@@ -7,7 +7,7 @@ oneThing: "This box holds the single action you want readers to remember, in one
 draft: true
 ---
 
-This is a placeholder, not a real guide. It's marked as a draft, so it shows up in previews but never on the live site. To start a new post, copy this whole folder, give the copy a new name (that name becomes the web address), and replace the text.
+This is the template for a new guide. Copy it into a new folder in `src/content/posts/` as `index.md`, then replace the text. Keep `draft: true` until the post is approved.
 
 Every guide follows the same four parts, so readers always know where they are.
 

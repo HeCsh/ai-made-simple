@@ -3,7 +3,7 @@
 This is "Security in the AI era", a blog owned and written by Hemansh (16), with his father Mohit reviewing. Audience: teenagers, non-technical adults and older people.
 
 ## Ground rules
-- Hemansh writes the post text and the About page in his own words. Do not write or rewrite post prose or his bio unless explicitly asked; help with structure, layout, diagrams, code and fact-checking instead.
+- Hemansh owns the post text and the About page. Write or rewrite prose only when Mohit or Hemansh explicitly asks (Mohit asked for the first post and About page on 2026-12-01). The About page discloses that AI tools help with research, writing and building; keep that line accurate.
 - Explain scams well enough to recognize them, never well enough to run them.
 - Every factual claim in a post links to a source, preferably official (FBI, FTC, CISA).
 - Keep the design calm and readable: large text, high contrast, one accent color (teal), no "hacker" styling. Check changes at phone width as well as desktop.
@@ -17,6 +17,6 @@ This is "Security in the AI era", a blog owned and written by Hemansh (16), with
 ## Structure
 - `src/data/site.ts`: site name, tagline, topics
 - `src/content.config.ts`: post fields (title, description, pubDate, topic, oneThing, draft)
-- `src/content/posts/<slug>/index.md`: one folder per post, images alongside
+- `src/content/posts/<slug>/index.md`: one folder per post, images alongside; `docs/post-template.md` is the template
 - `src/lib/posts.ts`: drafts are shown in dev, Vercel previews and with SHOW_DRAFTS=1; hidden in production
 - `src/layouts/BaseLayout.astro`, `src/styles/global.css`: shared layout and design tokens

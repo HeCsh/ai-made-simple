@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>How a voice-clone scam call works</title>
+  <rect width="720" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#545b62"/>
+    </marker>
+  </defs>
+
+  <text x="360" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2024">How the fake emergency call works</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="74" width="300" height="140" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="64" cy="108" r="18" fill="#1c2024"/><text x="64" y="115" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="92" y="115" font-size="21" font-weight="700" fill="#1c2024">Grab a voice</text>
+  <text x="52" y="152" font-size="17" fill="#1c2024">A few seconds of someone</text>
+  <text x="52" y="176" font-size="17" fill="#1c2024">talking, taken from a video</text>
+  <text x="52" y="200" font-size="17" fill="#1c2024">they posted online.</text>
+
+  <line x1="338" y1="144" x2="382" y2="144" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <!-- Step 2 -->
+  <rect x="390" y="74" width="300" height="140" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="424" cy="108" r="18" fill="#1c2024"/><text x="424" y="115" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="452" y="115" font-size="21" font-weight="700" fill="#1c2024">AI copies it</text>
+  <text x="412" y="152" font-size="17" fill="#1c2024">Software learns the voice</text>
+  <text x="412" y="176" font-size="17" fill="#1c2024">and can make it say</text>
+  <text x="412" y="200" font-size="17" fill="#1c2024">anything, even crying.</text>
+
+  <path d="M540 222 V250 H180 V270" fill="none" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <!-- Step 3 -->
+  <rect x="30" y="278" width="300" height="140" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="64" cy="312" r="18" fill="#1c2024"/><text x="64" y="319" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="92" y="319" font-size="21" font-weight="700" fill="#1c2024">The panicked call</text>
+  <text x="52" y="356" font-size="17" fill="#1c2024">"Mom, I'm in trouble!"</text>
+  <text x="52" y="380" font-size="17" fill="#1c2024">An accident, an arrest.</text>
+  <text x="52" y="404" font-size="17" fill="#1c2024">Short, crying, scared.</text>
+
+  <line x1="338" y1="348" x2="382" y2="348" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <!-- Step 4 -->
+  <rect x="390" y="278" width="300" height="140" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="424" cy="312" r="18" fill="#1c2024"/><text x="424" y="319" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">4</text>
+  <text x="452" y="319" font-size="21" font-weight="700" fill="#1c2024">Pressure for money</text>
+  <text x="412" y="356" font-size="17" fill="#1c2024">A fake "lawyer" or "officer"</text>
+  <text x="412" y="380" font-size="17" fill="#1c2024">wants cash fast, and says</text>
+  <text x="412" y="404" font-size="17" fill="#1c2024">to keep it secret.</text>
+
+  <!-- Fix -->
+  <rect x="30" y="446" width="660" height="92" rx="16" fill="#0b6a6a"/>
+  <text x="360" y="483" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Break the chain: hang up and call back</text>
+  <text x="360" y="514" text-anchor="middle" font-size="18" fill="#e6f2f1">on a number you already know. Ask for your family code word.</text>
+</svg>
