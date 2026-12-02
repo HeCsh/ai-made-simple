@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import { TOPICS } from '../../data/site';
+import { getVisiblePosts } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getVisiblePosts();
+  return TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug)).map((topic) => ({
+    params: { topic: topic.slug },
+    props: { topic, posts: posts.filter((p) => p.data.topic === topic.slug) },
+  }));
+}
+
+const { topic, posts } = Astro.props;
+---
+<BaseLayout title={topic.name} description={topic.description}>
+  <div class="container page">
+    <p class="eyebrow">Topic</p>
+    <h1>{topic.name}</h1>
+    <p class="lede measure">{topic.description}</p>
+    <div class="grid">
+      {posts.map((post) => <PostCard post={post} showTopic={false} />)}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+  .lede { font-size: 1.15rem; color: var(--muted); margin-bottom: 2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.25rem; }
+</style>

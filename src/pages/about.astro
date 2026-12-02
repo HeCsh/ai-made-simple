@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="About" description={`Who writes ${SITE.name} and why.`}>
+  <div class="container page prose">
+    <h1>About</h1>
+
+    <!--
+      HEMANSH: this page is yours to write, in your own words.
+      Replace each bracketed prompt below with a few sentences, then delete the brackets.
+    -->
+
+    <p class="placeholder">[Who you are: one or two sentences. Name, age or grade if you want, where you're from.]</p>
+
+    <p class="placeholder">[Why you started this site. What happened, or what you noticed, that made you want to explain AI scams to people?]</p>
+
+    <h2>How each guide works</h2>
+    <p>
+      Every guide covers one trick. It starts with a real case, shows how the trick works in a
+      simple picture, explains what AI changed, and ends with the one thing you can do about it.
+      Each one takes about five minutes to read.
+    </p>
+
+    <h2>How the facts are checked</h2>
+    <p class="placeholder">[Explain your process: where your facts come from (FBI, FTC and other official sources) and who reviews each post before it goes live.]</p>
+
+    <h2>Get in touch</h2>
+    <p class="placeholder">[How readers can suggest a topic or point out a mistake.]</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+  .placeholder {
+    background: var(--warn-soft);
+    border: 1px dashed var(--warn-border);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    color: var(--muted);
+  }
+</style>

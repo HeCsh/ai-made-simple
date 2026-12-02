@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="720" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#545b62"/>
+    </marker>
+  </defs>
+
+  <g>
+    <rect x="30" y="60" width="190" height="100" rx="14" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+    <text x="125" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="#1c2024">Urgent message</text>
+    <text x="125" y="130" text-anchor="middle" font-size="16" fill="#545b62">"Act now!"</text>
+  </g>
+
+  <line x1="228" y1="110" x2="282" y2="110" stroke="#545b62" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="290" y="60" width="150" height="100" rx="14" fill="#e6f2f1" stroke="#0b6a6a" stroke-width="2"/>
+    <text x="365" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="#084f4f">Pause</text>
+    <text x="365" y="130" text-anchor="middle" font-size="16" fill="#545b62">Don't reply yet</text>
+  </g>
+
+  <line x1="448" y1="110" x2="482" y2="110" stroke="#545b62" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="490" y="60" width="210" height="100" rx="14" fill="#0b6a6a"/>
+    <text x="595" y="102" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Check directly</text>
+    <text x="595" y="130" text-anchor="middle" font-size="16" fill="#e6f2f1">Call a number you know</text>
+  </g>
+</svg>

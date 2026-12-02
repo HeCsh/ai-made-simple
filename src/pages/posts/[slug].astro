@@ -1,0 +1,78 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getTopic } from '../../data/site';
+import { getVisiblePosts, formatDate, readingMinutes, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getVisiblePosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props as { post: Post };
+const { Content } = await render(post);
+const topic = getTopic(post.data.topic);
+const d = post.data;
+---
+<BaseLayout title={d.title} description={d.description}>
+  <article class="container post">
+    {d.draft && (
+      <p class="draft-banner" role="note">
+        <strong>Draft.</strong> This post is only visible in previews. It will not appear on the live site until it is marked as published.
+      </p>
+    )}
+    <header class="post-header measure">
+      {topic && <a class="eyebrow" href={`/topics/${topic.slug}`}>{topic.name}</a>}
+      <h1>{d.title}</h1>
+      <p class="lede">{d.description}</p>
+      <p class="meta">
+        By {d.author} · {formatDate(d.pubDate)} · {readingMinutes(post)} min read
+        {d.updatedDate && <> · Updated {formatDate(d.updatedDate)}</>}
+      </p>
+    </header>
+
+    <aside class="one-thing measure" aria-label="The one thing to do">
+      <p class="one-thing-label">The one thing to do</p>
+      <p class="one-thing-text">{d.oneThing}</p>
+    </aside>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <footer class="post-footer measure">
+      <a href={topic ? `/topics/${topic.slug}` : '/'}>← More {topic ? topic.name.toLowerCase() : ''} guides</a>
+    </footer>
+  </article>
+</BaseLayout>
+
+<style>
+  .post { padding-top: 2.5rem; }
+  .post-header { margin-bottom: 1.75rem; }
+  .post-header h1 { margin-top: 0.5rem; }
+  .lede { font-size: 1.2rem; color: var(--muted); margin-bottom: 0.75rem; }
+  .one-thing {
+    background: var(--accent-soft);
+    border-left: 6px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 1.1rem 1.4rem;
+    margin: 0 0 2.25rem;
+  }
+  .one-thing-label {
+    margin: 0 0 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+  }
+  .one-thing-text { margin: 0; font-size: 1.2rem; font-weight: 600; }
+  .draft-banner {
+    background: var(--warn-soft);
+    border: 1px solid var(--warn-border);
+    border-radius: var(--radius);
+    padding: 0.8rem 1.1rem;
+    max-width: var(--measure);
+  }
+  .post-footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+</style>

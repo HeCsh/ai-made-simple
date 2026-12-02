@@ -1,0 +1,23 @@
+export const SITE = {
+  name: 'Security in the AI era',
+  tagline: 'Plain-English guides to staying safe and smart with AI.',
+  author: 'Hemansh',
+};
+
+// Each post belongs to one topic. To add a topic, add it here.
+// A topic only appears on the site once it has at least one published post.
+export const TOPICS = [
+  {
+    slug: 'security',
+    name: 'Security',
+    description:
+      'How scams and online tricks work now that AI is involved, and the simple habits that keep you safe.',
+  },
+] as const;
+
+export type TopicSlug = (typeof TOPICS)[number]['slug'];
+export const TOPIC_SLUGS = TOPICS.map((t) => t.slug) as [TopicSlug, ...TopicSlug[]];
+
+export function getTopic(slug: string) {
+  return TOPICS.find((t) => t.slug === slug);
+}

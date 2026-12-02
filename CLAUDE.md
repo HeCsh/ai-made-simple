@@ -1,0 +1,22 @@
+# Notes for Claude
+
+This is "Security in the AI era", a blog owned and written by Hemansh (16), with his father Mohit reviewing. Audience: teenagers, non-technical adults and older people.
+
+## Ground rules
+- Hemansh writes the post text and the About page in his own words. Do not write or rewrite post prose or his bio unless explicitly asked; help with structure, layout, diagrams, code and fact-checking instead.
+- Explain scams well enough to recognize them, never well enough to run them.
+- Every factual claim in a post links to a source, preferably official (FBI, FTC, CISA).
+- Keep the design calm and readable: large text, high contrast, one accent color (teal), no "hacker" styling. Check changes at phone width as well as desktop.
+
+## Workflow
+- Never commit to `main` directly. Work on a branch, build, check screenshots, open a pull request. Mohit approves and merges.
+- Push every finished change before ending a session; the workspace is temporary.
+- Build check: `npm run build` (use `SHOW_DRAFTS=1 npm run build` to include drafts).
+- Astro is pinned to 7.4.12 on purpose: 7.4.13 depended on a package version that wasn't installable on 2026-12-01. Upgrade only after confirming a clean install and build.
+
+## Structure
+- `src/data/site.ts`: site name, tagline, topics
+- `src/content.config.ts`: post fields (title, description, pubDate, topic, oneThing, draft)
+- `src/content/posts/<slug>/index.md`: one folder per post, images alongside
+- `src/lib/posts.ts`: drafts are shown in dev, Vercel previews and with SHOW_DRAFTS=1; hidden in production
+- `src/layouts/BaseLayout.astro`, `src/styles/global.css`: shared layout and design tokens
