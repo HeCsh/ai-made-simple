@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { SITE, TOPICS } from '../data/site';
+import { getVisiblePosts } from '../lib/posts';
+
+const posts = await getVisiblePosts();
+const latest = posts.slice(0, 6);
+const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
+---
+<BaseLayout>
+  <section class="hero">
+    <div class="container">
+      <h1>{SITE.name}</h1>
+      <p class="tagline">{SITE.tagline}</p>
+      <p class="intro measure">
+        AI has made scams faster, more convincing and harder to spot. Each week, one short guide
+        explains a single trick, shows how it works in a simple diagram, and tells you the one thing
+        to do about it. No jargon, written for every age.
+      </p>
+    </div>
+  </section>
+
+  <section class="container section" aria-labelledby="latest">
+    <h2 id="latest">Latest guides</h2>
+    {latest.length === 0 ? (
+      <p class="meta">The first guide is on its way.</p>
+    ) : (
+      <div class="grid">
+        {latest.map((post) => <PostCard post={post} />)}
+      </div>
+    )}
+  </section>
+
+  {activeTopics.length > 0 && (
+    <section class="container section" aria-labelledby="topics">
+      <h2 id="topics">Topics</h2>
+      <ul class="topics">
+        {activeTopics.map((t) => (
+          <li>
+            <a href={`/topics/${t.slug}`}>{t.name}</a>
+            <span>{t.description}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(180deg, var(--accent-soft), var(--bg));
+    padding: 3.5rem 0 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .tagline {
+    font-size: 1.3rem;
+    color: var(--accent-strong);
+    font-weight: 500;
+    margin-bottom: 1.25rem;
+  }
+  .intro { color: var(--muted); margin: 0; }
+  .section { margin-top: 2.5rem; }
+  .section h2 { margin-top: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: 1.25rem;
+  }
+  .topics { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .topics li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.4rem;
+    display: grid;
+    gap: 0.25rem;
+    max-width: var(--measure);
+  }
+  .topics a { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
+  .topics span { color: var(--muted); }
+</style>

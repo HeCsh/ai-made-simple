@@ -1,0 +1,45 @@
+---
+import type { Post } from '../lib/posts';
+import { formatDate, readingMinutes } from '../lib/posts';
+import { getTopic } from '../data/site';
+
+interface Props { post: Post; showTopic?: boolean }
+const { post, showTopic = true } = Astro.props;
+const topic = getTopic(post.data.topic);
+---
+<article class="card">
+  {showTopic && topic && <p class="eyebrow">{topic.name}</p>}
+  <h3><a href={`/posts/${post.id}`}>{post.data.title}</a></h3>
+  <p>{post.data.description}</p>
+  <p class="meta">
+    {post.data.draft && <span class="draft-tag">Draft</span>}
+    {formatDate(post.data.pubDate)} · {readingMinutes(post)} min read
+  </p>
+</article>
+
+<style>
+  .card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.4rem 1.5rem 1.1rem;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .card:hover { border-color: var(--accent); box-shadow: 0 4px 18px rgba(11, 106, 106, 0.08); }
+  .card h3 { margin: 0.25rem 0 0.5rem; font-size: 1.3rem; }
+  .card h3 a { color: var(--text); text-decoration: none; }
+  /* Make the whole card clickable */
+  .card h3 a::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius); }
+  .card p { margin-bottom: 0.6rem; }
+  .card .meta { margin: 0; }
+  .draft-tag {
+    background: var(--warn-soft);
+    border: 1px solid var(--warn-border);
+    border-radius: 6px;
+    padding: 0 0.4rem;
+    margin-right: 0.4rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+</style>

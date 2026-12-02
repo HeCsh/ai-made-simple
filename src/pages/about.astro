@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+<BaseLayout title="About" description={`Who writes ${SITE.name} and why.`}>
+  <div class="container page prose">
+    <h1>About</h1>
+
+    <p>
+      I'm Hemansh, a 16-year-old high school student. I spend a lot of my time building things
+      with AI, and I've watched the same tools that make my projects better also make scams faster,
+      cheaper and much more convincing.
+    </p>
+
+    <p>
+      Most of the advice about this is written for people who already understand technology. The
+      people most likely to be fooled, including grandparents, parents and a lot of people my age,
+      don't need the technical details. They need to know what the trick looks like and what to do
+      when it happens. That's what this site is for.
+    </p>
+
+    <h2>How each guide works</h2>
+    <p>
+      Every guide covers one trick. It starts with a real case, shows how the trick works in a
+      simple picture, explains what AI changed, and ends with the one thing you can do about it.
+      Each one takes about five minutes to read.
+    </p>
+
+    <h2>How the facts are checked</h2>
+    <p>
+      Every fact links to where it came from, usually official sources like the FBI and the Federal
+      Trade Commission. I use AI tools to help with research, writing and building this site, and
+      every guide is checked against its sources and reviewed by a parent before it goes live.
+    </p>
+
+    <h2>Explaining, not teaching</h2>
+    <p>
+      These guides explain scams well enough for you to recognize them. They never explain them well
+      enough for someone to run one.
+    </p>
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+</style>

@@ -1,0 +1,122 @@
+---
+import '../styles/global.css';
+import { SITE } from '../data/site';
+import { getVisiblePosts } from '../lib/posts';
+import { TOPICS } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = SITE.tagline } = Astro.props;
+const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+
+const posts = await getVisiblePosts();
+const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b6a6a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 3 5 7.5v7.8c0 6.9 4.6 11.9 11 13.7 6.4-1.8 11-6.8 11-13.7V7.5L16 3Z" fill="currentColor" />
+            <path d="m11 16.2 3.6 3.6L21.5 13" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>{SITE.name}</span>
+        </a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/" aria-current={isCurrent('/') ? 'page' : undefined}>Home</a></li>
+            {activeTopics.map((t) => (
+              <li><a href={`/topics/${t.slug}`} aria-current={isCurrent(`/topics/${t.slug}`) ? 'page' : undefined}>{t.name}</a></li>
+            ))}
+            <li><a href="/about" aria-current={isCurrent('/about') ? 'page' : undefined}>About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">{SITE.name}</p>
+        <p>{SITE.tagline} Written by {SITE.author}.</p>
+        <p>
+          Think you've been scammed? Report it to the FTC at{' '}
+          <a href="https://reportfraud.ftc.gov">reportfraud.ftc.gov</a>,
+          and call your bank right away if money was sent.
+        </p>
+        <p class="meta">This site explains how scams work so you can spot them. It is not legal or financial advice.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .brand-mark { width: 1.9rem; height: 1.9rem; color: var(--accent); flex: none; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+  nav li { margin: 0; }
+  nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.35rem 0;
+    border-bottom: 3px solid transparent;
+  }
+  nav a:hover { color: var(--accent); }
+  nav a[aria-current='page'] { border-bottom-color: var(--accent); }
+
+  main { min-height: 60vh; }
+
+  .site-footer {
+    margin-top: 5rem;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 2.5rem 0 3rem;
+  }
+  .footer-inner { max-width: var(--wide); }
+  .footer-inner p { max-width: var(--measure); margin-bottom: 0.75rem; }
+  .footer-brand { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; }
+</style>
