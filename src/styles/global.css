@@ -134,3 +134,8 @@ img, svg, video { max-width: 100%; height: auto; }
   border-radius: 5px;
   font-size: 0.9em;
 }
+
+.prose table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; }
+.prose th, .prose td { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+.prose th { background: var(--accent-soft); }
+.prose td { background: var(--surface); }

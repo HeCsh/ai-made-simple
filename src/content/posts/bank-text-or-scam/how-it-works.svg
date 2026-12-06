@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 642" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>How a scam text works</title>
+  <rect width="480" height="642" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#545b62"/></marker></defs>
+  <text x="240.0" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2024">How a scam text works</text>
+  <rect x="24" y="70" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="102" r="17" fill="#1c2024"/><text x="58" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="86" y="110" font-size="21" font-weight="700" fill="#1c2024">A surprise text arrives</text>
+  <text x="46" y="144" font-size="18" fill="#1c2024">"Your package could not be</text>
+  <text x="46" y="170" font-size="18" fill="#1c2024">delivered." Plus a link.</text>
+  <line x1="240.0" y1="182" x2="240.0" y2="208" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="216" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="248" r="17" fill="#1c2024"/><text x="58" y="255" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="86" y="256" font-size="21" font-weight="700" fill="#1c2024">A fake website opens</text>
+  <text x="46" y="290" font-size="18" fill="#1c2024">Real-looking logo and colors.</text>
+  <text x="46" y="316" font-size="18" fill="#1c2024">It is not the real site.</text>
+  <line x1="240.0" y1="328" x2="240.0" y2="354" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="362" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="394" r="17" fill="#1c2024"/><text x="58" y="401" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="86" y="402" font-size="21" font-weight="700" fill="#1c2024">It asks you to "fix" it</text>
+  <text x="46" y="436" font-size="18" fill="#1c2024">Pay a small fee or confirm</text>
+  <text x="46" y="462" font-size="18" fill="#1c2024">your card and details.</text>
+  <line x1="240.0" y1="474" x2="240.0" y2="500" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="508" width="432" height="110" rx="16" fill="#0b6a6a"/>
+  <text x="240.0" y="548" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Never tap the link</text>
+  <text x="240.0" y="580" text-anchor="middle" font-size="18" fill="#e6f2f1">Open the company's app or type</text>
+  <text x="240.0" y="606" text-anchor="middle" font-size="18" fill="#e6f2f1">its web address yourself.</text>
+</svg>
