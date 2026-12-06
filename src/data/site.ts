@@ -13,6 +13,12 @@ export const TOPICS = [
     description:
       'How scams and online tricks work now that AI is involved, and the simple habits that keep you safe.',
   },
+  {
+    slug: 'using-ai',
+    name: 'Using AI well',
+    description:
+      'Simple, practical ways to get real help from AI tools like ChatGPT, and how to avoid their common mistakes.',
+  },
 ] as const;
 
 export type TopicSlug = (typeof TOPICS)[number]['slug'];

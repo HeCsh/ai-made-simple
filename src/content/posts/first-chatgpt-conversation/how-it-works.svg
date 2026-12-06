@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 590" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>How a chat with ChatGPT works</title>
+  <rect width="480" height="590" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#545b62"/></marker></defs>
+  <text x="240.0" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2024">How a chat with ChatGPT works</text>
+  <rect x="24" y="70" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="102" r="17" fill="#1c2024"/><text x="58" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="86" y="110" font-size="21" font-weight="700" fill="#1c2024">Ask in plain words</text>
+  <text x="46" y="144" font-size="18" fill="#1c2024">Type it like a text to a</text>
+  <text x="46" y="170" font-size="18" fill="#1c2024">helpful friend.</text>
+  <line x1="240.0" y1="182" x2="240.0" y2="208" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="216" width="432" height="82" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="248" r="17" fill="#1c2024"/><text x="58" y="255" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="86" y="256" font-size="21" font-weight="700" fill="#1c2024">Read the answer</text>
+  <text x="46" y="290" font-size="18" fill="#1c2024">It replies in seconds.</text>
+  <line x1="240.0" y1="302" x2="240.0" y2="328" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="336" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="368" r="17" fill="#1c2024"/><text x="58" y="375" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="86" y="376" font-size="21" font-weight="700" fill="#1c2024">Tell it what to change</text>
+  <text x="46" y="410" font-size="18" fill="#1c2024">"Shorter, please."</text>
+  <text x="46" y="436" font-size="18" fill="#1c2024">"Make it friendlier."</text>
+  <line x1="240.0" y1="448" x2="240.0" y2="474" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="482" width="432" height="84" rx="16" fill="#0b6a6a"/>
+  <text x="240.0" y="522" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Repeat until it's right</text>
+  <text x="240.0" y="554" text-anchor="middle" font-size="18" fill="#e6f2f1">It doesn't mind being corrected.</text>
+</svg>

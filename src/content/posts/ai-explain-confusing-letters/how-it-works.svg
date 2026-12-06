@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 616" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>Understanding a letter with AI</title>
+  <rect width="480" height="616" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#545b62"/></marker></defs>
+  <text x="240.0" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2024">Understanding a letter with AI</text>
+  <rect x="24" y="70" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="102" r="17" fill="#1c2024"/><text x="58" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="86" y="110" font-size="21" font-weight="700" fill="#1c2024">Remove private details</text>
+  <text x="46" y="144" font-size="18" fill="#1c2024">Names, account numbers,</text>
+  <text x="46" y="170" font-size="18" fill="#1c2024">ID numbers. Use [my name].</text>
+  <line x1="240.0" y1="182" x2="240.0" y2="208" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="216" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="248" r="17" fill="#1c2024"/><text x="58" y="255" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="86" y="256" font-size="21" font-weight="700" fill="#1c2024">Ask for plain words</text>
+  <text x="46" y="290" font-size="18" fill="#1c2024">"Explain this simply. What</text>
+  <text x="46" y="316" font-size="18" fill="#1c2024">is it telling me?"</text>
+  <line x1="240.0" y1="328" x2="240.0" y2="354" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="362" width="432" height="82" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="394" r="17" fill="#1c2024"/><text x="58" y="401" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="86" y="402" font-size="21" font-weight="700" fill="#1c2024">Ask what to do</text>
+  <text x="46" y="436" font-size="18" fill="#1c2024">"Do I owe anything? By when?"</text>
+  <line x1="240.0" y1="448" x2="240.0" y2="474" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="482" width="432" height="110" rx="16" fill="#0b6a6a"/>
+  <text x="240.0" y="522" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Confirm with the sender</text>
+  <text x="240.0" y="554" text-anchor="middle" font-size="18" fill="#e6f2f1">Call the number on their</text>
+  <text x="240.0" y="580" text-anchor="middle" font-size="18" fill="#e6f2f1">official website or your card.</text>
+</svg>

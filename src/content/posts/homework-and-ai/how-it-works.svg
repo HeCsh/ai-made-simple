@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 616" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>Helping vs. cheating</title>
+  <rect width="480" height="616" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#545b62"/></marker></defs>
+  <text x="240.0" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2024">Helping vs. cheating</text>
+  <rect x="24" y="70" width="432" height="82" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="102" r="17" fill="#1c2024"/><text x="58" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="86" y="110" font-size="21" font-weight="700" fill="#1c2024">You're stuck on homework</text>
+  <text x="46" y="144" font-size="18" fill="#1c2024">A math step, an essay, a topic.</text>
+  <line x1="240.0" y1="156" x2="240.0" y2="182" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="190" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="222" r="17" fill="#1c2024"/><text x="58" y="229" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="86" y="230" font-size="21" font-weight="700" fill="#1c2024">Ask it to explain</text>
+  <text x="46" y="264" font-size="18" fill="#1c2024">"Walk me through it, one step</text>
+  <text x="46" y="290" font-size="18" fill="#1c2024">at a time." You learn it.</text>
+  <line x1="240.0" y1="302" x2="240.0" y2="328" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="336" width="432" height="108" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="368" r="17" fill="#1c2024"/><text x="58" y="375" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="86" y="376" font-size="21" font-weight="700" fill="#1c2024">Not to do it for you</text>
+  <text x="46" y="410" font-size="18" fill="#1c2024">"Write my essay." You hand in</text>
+  <text x="46" y="436" font-size="18" fill="#1c2024">work that isn't yours.</text>
+  <line x1="240.0" y1="448" x2="240.0" y2="474" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="24" y="482" width="432" height="110" rx="16" fill="#0b6a6a"/>
+  <text x="240.0" y="522" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">The test</text>
+  <text x="240.0" y="554" text-anchor="middle" font-size="18" fill="#e6f2f1">Do you understand more now,</text>
+  <text x="240.0" y="580" text-anchor="middle" font-size="18" fill="#e6f2f1">or did it just do the work?</text>
+</svg>
