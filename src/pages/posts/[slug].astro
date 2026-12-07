@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getTopic } from '../../data/site';
+import { getTopic, SITE } from '../../data/site';
 import { getVisiblePosts, formatDate, readingMinutes, type Post } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -40,6 +40,12 @@ const d = post.data;
       <Content />
     </div>
 
+    <aside class="share measure" aria-label="Share this guide">
+      <p class="share-title">Know someone who should read this?</p>
+      <p>Be a good neighbor: send this guide to a friend or family member who'd find it useful.</p>
+      <p><a class="button" href={`mailto:?subject=${encodeURIComponent(d.title)}&body=${encodeURIComponent(`I thought you'd find this useful: ${new URL(`/posts/${post.id}`, SITE.url)}`)}`}>Email it to someone</a></p>
+    </aside>
+
     <footer class="post-footer measure">
       <a href={topic ? `/topics/${topic.slug}` : '/'}>← More {topic ? topic.name.toLowerCase() : ''} guides</a>
     </footer>
@@ -74,5 +80,12 @@ const d = post.data;
     padding: 0.8rem 1.1rem;
     max-width: var(--measure);
   }
+  .share {
+    margin-top: 3rem;
+    background: var(--accent-soft);
+    border-radius: var(--radius);
+    padding: 1.3rem 1.5rem 0.4rem;
+  }
+  .share-title { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; margin-bottom: 0.4rem; }
   .post-footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
 </style>

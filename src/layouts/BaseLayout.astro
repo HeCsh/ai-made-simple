@@ -26,6 +26,8 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
     <meta property="og:title" content={title ?? SITE.name} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, SITE.url)} />
     <meta name="theme-color" content="#0b6a6a" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
@@ -35,8 +37,8 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
       <div class="container header-inner">
         <a class="brand" href="/">
           <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M16 3 5 7.5v7.8c0 6.9 4.6 11.9 11 13.7 6.4-1.8 11-6.8 11-13.7V7.5L16 3Z" fill="currentColor" />
-            <path d="m11 16.2 3.6 3.6L21.5 13" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M16 3.5 3 14.2h3.6V28h18.8V14.2H29L16 3.5Z" fill="currentColor" />
+            <path d="M16 23.6s-5.2-3.1-5.2-6.6c0-1.7 1.3-3 2.9-3 1 0 1.8.5 2.3 1.3.5-.8 1.3-1.3 2.3-1.3 1.6 0 2.9 1.3 2.9 3 0 3.5-5.2 6.6-5.2 6.6Z" fill="#fff" />
           </svg>
           <span>{SITE.name}</span>
         </a>
@@ -59,13 +61,13 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
     <footer class="site-footer">
       <div class="container footer-inner">
         <p class="footer-brand">{SITE.name}</p>
-        <p>{SITE.tagline} Written by {SITE.author}.</p>
+        <p>{SITE.tagline} A volunteer project started by {SITE.author}.</p>
         <p>
           Think you've been scammed? Report it to the FTC at{' '}
           <a href="https://reportfraud.ftc.gov">reportfraud.ftc.gov</a>,
           and call your bank right away if money was sent.
         </p>
-        <p class="meta">This site explains how scams work so you can spot them. It is not legal or financial advice.</p>
+        <p class="meta">Our guides explain how AI tools and scams work so you can use one and spot the other. They are not legal, medical or financial advice.</p>
       </div>
     </footer>
   </body>

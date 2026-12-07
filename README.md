@@ -1,8 +1,8 @@
-# Security in the AI era
+# AI Neighbors
 
-*Plain-English guides to staying safe and smart with AI.*
+*Friendly, plain-English help with AI, from neighbor to neighbor.*
 
-A weekly blog by Hemansh. Each post explains one scam or security idea for people who aren't tech experts: teenagers, parents and grandparents.
+Live at **https://aineighbors.org**. A volunteer project started by Hemansh: neighbors helping neighbors understand AI. Each guide explains one thing, from spotting AI-powered scams to using tools like ChatGPT well, for people who aren't tech experts: teenagers, parents and grandparents.
 
 Built with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.com).
 
