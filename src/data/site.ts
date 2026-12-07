@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'AI Neighbors',
   tagline: 'Friendly, plain-English help with AI, from neighbor to neighbor.',
-  url: 'https://aineighbors.org',
+  url: 'https://www.aineighbors.org',
   author: 'Hemansh',
 };
 
