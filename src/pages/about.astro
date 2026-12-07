@@ -2,28 +2,36 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
 ---
-<BaseLayout title="About" description={`Who writes ${SITE.name} and why.`}>
+<BaseLayout title="About" description={`What ${SITE.name} is, who runs it and why.`}>
   <div class="container page prose">
-    <h1>About</h1>
+    <h1>About AI Neighbors</h1>
 
+    <p class="lede">
+      AI Neighbors is a volunteer project with a simple idea: when something new and confusing comes
+      along, the best help often comes from a friendly neighbor who has figured it out and is happy
+      to explain.
+    </p>
+
+    <h2>Why we started</h2>
     <p>
-      I'm Hemansh, a 16-year-old high school student. I spend a lot of my time building things
-      with AI, and I've watched the same tools that make my projects better also make scams faster,
+      I'm Hemansh, a 16-year-old high school student. I spend a lot of my time building things with
+      AI, and I've watched the same tools that make my projects better also make scams faster,
       cheaper and much more convincing.
     </p>
-
     <p>
-      Most of the advice about this is written for people who already understand technology. The
-      people most likely to be fooled, including grandparents, parents and a lot of people my age,
-      don't need the technical details. They need to know what the trick looks like and what to do
-      when it happens. That's what this site is for.
+      Most advice about AI is written for people who already understand technology. The people who
+      need it most, including grandparents, parents and a lot of people my age, don't need the
+      technical details. They need someone to explain what's going on, show them what to watch out
+      for, and help them get real use out of these tools. That's what a good neighbor does, and
+      that's what this site is for.
     </p>
 
-    <h2>How each guide works</h2>
+    <h2>What you'll find here</h2>
     <p>
-      Every guide covers one trick. It starts with a real case, shows how the trick works in a
-      simple picture, explains what AI changed, and ends with the one thing you can do about it.
-      Each one takes about five minutes to read.
+      Short guides on two kinds of things: <a href="/topics/security">staying safe</a> from scams that
+      use AI, and <a href="/topics/using-ai">using AI well</a> for everyday tasks. Each guide covers one
+      thing, shows it in a simple picture, and ends with the one thing you can do about it. Each one
+      takes about five minutes to read.
     </p>
 
     <h2>How the facts are checked</h2>
@@ -33,14 +41,21 @@ import { SITE } from '../data/site';
       every guide is checked against its sources and reviewed by a parent before it goes live.
     </p>
 
-    <h2>Explaining, not teaching</h2>
+    <h2>Explaining, not teaching tricks</h2>
     <p>
-      These guides explain scams well enough for you to recognize them. They never explain them well
+      Our guides explain scams well enough for you to recognize them. They never explain them well
       enough for someone to run one.
+    </p>
+
+    <h2>Pass it on</h2>
+    <p>
+      The most neighborly thing you can do is share what you learn. If a guide helped you, send it to
+      someone who might need it too.
     </p>
   </div>
 </BaseLayout>
 
 <style>
   .page { padding-top: 2.5rem; }
+  .lede { font-size: 1.2rem; color: var(--muted); }
 </style>

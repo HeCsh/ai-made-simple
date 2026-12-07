@@ -1,12 +1,12 @@
 # Notes for Claude
 
-This is "Security in the AI era", a blog owned and written by Hemansh (16), with his father Mohit reviewing. Audience: teenagers, non-technical adults and older people.
+This is "AI Neighbors" (aineighbors.org), a volunteer AI-education site owned by Hemansh (16), with his father Mohit reviewing. Theme: a friendly neighbor helping the community understand AI. Topics: security (AI-powered scams) and using AI well. Audience: teenagers, non-technical adults and older people. The site was called "Security in the AI era" until 2026-12-06.
 
 ## Ground rules
 - Hemansh owns the post text and the About page. Write or rewrite prose only when Mohit or Hemansh explicitly asks (Mohit asked for the first post and About page on 2026-12-01). The About page discloses that AI tools help with research, writing and building; keep that line accurate.
 - Explain scams well enough to recognize them, never well enough to run them.
 - Every factual claim in a post links to a source, preferably official (FBI, FTC, CISA).
-- Keep the design calm and readable: large text, high contrast, one accent color (teal), no "hacker" styling. Check changes at phone width as well as desktop.
+- Keep the design calm, warm and readable: large text, high contrast, one accent color (teal), house logo, neighborly tone, no "hacker" styling. Check changes at phone width as well as desktop.
 
 ## Workflow
 - Never commit to `main` directly. Work on a branch, build, check screenshots, open a pull request. Mohit approves and merges.

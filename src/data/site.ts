@@ -1,6 +1,7 @@
 export const SITE = {
-  name: 'Security in the AI era',
-  tagline: 'Plain-English guides to staying safe and smart with AI.',
+  name: 'AI Neighbors',
+  tagline: 'Friendly, plain-English help with AI, from neighbor to neighbor.',
+  url: 'https://aineighbors.org',
   author: 'Hemansh',
 };
 
