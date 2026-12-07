@@ -1,7 +1,7 @@
 ---
 title: "Your first conversation with ChatGPT: five things to ask it today"
 description: "Never used a chatbot? Here are five easy, useful things to try, and two settings to check before you start."
-pubDate: 2026-12-06
+pubDate: 2026-09-16
 topic: using-ai
 oneThing: "Talk to it like a helpful person, and if the first answer misses, just tell it what to change."
 draft: false

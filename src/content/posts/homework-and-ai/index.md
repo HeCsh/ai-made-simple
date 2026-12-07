@@ -1,7 +1,7 @@
 ---
 title: "Homework and AI: helping vs. cheating"
 description: "Most teens now use chatbots for schoolwork. Here's where the line is between AI that helps you learn and AI that does the work for you, for students and their parents."
-pubDate: 2026-12-06
+pubDate: 2026-12-02
 topic: using-ai
 oneThing: "Use AI to explain things to you, not to produce the work you hand in, and check your school's rules first."
 draft: false

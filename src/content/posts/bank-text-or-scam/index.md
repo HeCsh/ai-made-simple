@@ -1,7 +1,7 @@
 ---
 title: "Is this text from your bank, or from a scammer?"
 description: "Fake delivery, bank and toll texts are the most common text scams, and they no longer have spelling mistakes to give them away. One habit protects you from all of them."
-pubDate: 2026-12-06
+pubDate: 2026-08-19
 topic: security
 oneThing: "Never tap a link in a surprise text. Open the company's app or type its website address yourself."
 draft: false

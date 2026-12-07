@@ -1,7 +1,7 @@
 ---
 title: "When AI sounds sure but is wrong"
 description: "Chatbots can make up facts and say them with total confidence. Here's a real case that cost two lawyers, and a simple way to check before you trust an answer."
-pubDate: 2026-12-06
+pubDate: 2026-10-21
 topic: using-ai
 oneThing: "For anything important, ask the chatbot where the information came from, then check that source yourself."
 draft: false
