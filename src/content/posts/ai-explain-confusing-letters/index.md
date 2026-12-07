@@ -1,7 +1,7 @@
 ---
 title: "Using AI to understand a confusing bill, letter or form"
 description: "Medical bills, insurance letters and official notices can be hard to read. AI can explain them in plain words, as long as you remove your private details first."
-pubDate: 2026-12-06
+pubDate: 2026-11-18
 topic: using-ai
 oneThing: "Before you paste anything in, remove names, account numbers and ID numbers, then ask it to explain the letter in simple words."
 draft: false
