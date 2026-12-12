@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 748" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>How to check a photo that might be AI-generated</title>
+  <rect width="480" height="748" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#545b62"/>
+    </marker>
+  </defs>
+
+  <text x="240" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#1c2024">How to check a suspicious photo</text>
+
+  <rect x="24" y="64" width="432" height="148" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="98" r="17" fill="#1c2024"/><text x="58" y="105" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="86" y="106" font-size="21" font-weight="700" fill="#1c2024">Look closely</text>
+  <text x="46" y="142" font-size="18" fill="#1c2024">Odd hands, faces, or jewelry.</text>
+  <text x="46" y="168" font-size="18" fill="#1c2024">Shadows that don't match.</text>
+  <text x="46" y="194" font-size="18" fill="#1c2024">Nonsense text, or skin too smooth.</text>
+
+  <line x1="240" y1="216" x2="240" y2="242" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="24" y="250" width="432" height="148" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="284" r="17" fill="#1c2024"/><text x="58" y="291" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="86" y="292" font-size="21" font-weight="700" fill="#1c2024">Search the picture</text>
+  <text x="46" y="328" font-size="18" fill="#1c2024">Use Google Lens to find this</text>
+  <text x="46" y="354" font-size="18" fill="#1c2024">photo on other websites.</text>
+  <text x="46" y="380" font-size="18" fill="#1c2024">A different story is a clue.</text>
+
+  <line x1="240" y1="402" x2="240" y2="428" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="24" y="436" width="432" height="148" rx="16" fill="#fff4dc" stroke="#e8c46a" stroke-width="2"/>
+  <circle cx="58" cy="470" r="17" fill="#1c2024"/><text x="58" y="477" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="86" y="478" font-size="21" font-weight="700" fill="#1c2024">Check the source</text>
+  <text x="46" y="514" font-size="18" fill="#1c2024">Who posted it? Read any</text>
+  <text x="46" y="540" font-size="18" fill="#1c2024">"AI content" label.</text>
+  <text x="46" y="566" font-size="18" fill="#1c2024">A missing label proves nothing.</text>
+
+  <line x1="240" y1="588" x2="240" y2="614" stroke="#545b62" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="24" y="622" width="432" height="102" rx="16" fill="#0b6a6a"/>
+  <text x="240" y="662" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">If it rushes you or wants money</text>
+  <text x="240" y="694" text-anchor="middle" font-size="18" fill="#e6f2f1">Verify first. A good fake can fool you.</text>
+</svg>
