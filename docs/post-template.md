@@ -1,5 +1,6 @@
 ---
 title: "Sample post: how every guide is laid out"
+# seoTitle: "Optional shorter title for Google, about 45 characters. The heading on the page stays title."
 description: "A placeholder that shows the shape of a guide. Copy this folder to start a new post, then replace everything."
 pubDate: 2026-12-01
 topic: security

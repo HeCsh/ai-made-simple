@@ -1,5 +1,6 @@
 ---
 title: "Using AI to understand a confusing bill, letter or form"
+seoTitle: "Using AI to explain a bill or letter"
 description: "Medical bills, insurance letters and official notices can be hard to read. AI can explain them in plain words, as long as you remove your private details first."
 pubDate: 2026-11-18
 topic: using-ai

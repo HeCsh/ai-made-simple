@@ -1,5 +1,6 @@
 ---
 title: "Your first conversation with ChatGPT: five things to ask it today"
+seoTitle: "ChatGPT for beginners: five things to ask"
 description: "Never used a chatbot? Here are five easy, useful things to try, and two settings to check before you start."
 pubDate: 2026-09-16
 topic: using-ai

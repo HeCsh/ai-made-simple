@@ -1,6 +1,8 @@
 export const SITE = {
   name: 'AI Neighbors',
   tagline: 'Friendly, plain-English help with AI, from neighbor to neighbor.',
+  // Home page browser title. Shorter than the tagline so Google does not cut it off.
+  homeTitle: 'AI Neighbors — Plain-English help with AI',
   url: 'https://www.aineighbors.org',
   author: 'Hemansh',
 };

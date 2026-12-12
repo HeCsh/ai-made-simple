@@ -10,7 +10,8 @@ Built with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.co
 
 1. Create a new folder in `src/content/posts/`. The folder name becomes the web address, so use short lowercase words with hyphens, e.g. `voice-clone-calls` → `/posts/voice-clone-calls`.
 2. Copy `docs/post-template.md` into the new folder as `index.md` and edit it. `src/content/posts/voice-clone-calls/` is a finished example. Fill in the settings at the top:
-   - `title`: the headline
+   - `title`: the headline on the page
+   - `seoTitle`: optional shorter title for Google and the browser tab, about 45 characters, so the full title stays under about 60. Leave it out when `title` is already short. The headline on the page stays `title`.
    - `description`: one or two sentences for cards and search results
    - `pubDate`: the publish date, e.g. `2026-12-08`
    - `topic`: must match a topic in `src/data/site.ts` (currently `security`)
