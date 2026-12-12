@@ -1,8 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
+import { breadcrumbList } from '../lib/seo';
 ---
-<BaseLayout title="About" description={`What ${SITE.name} is, who runs it and why.`}>
+<BaseLayout
+  title="About"
+  description={`What ${SITE.name} is, who runs it and why.`}
+  jsonLd={breadcrumbList([
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about' },
+  ])}
+>
   <div class="container page prose">
     <h1>About AI Neighbors</h1>
 

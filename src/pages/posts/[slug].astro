@@ -1,8 +1,10 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
 import { getTopic, SITE } from '../../data/site';
-import { getVisiblePosts, formatDate, readingMinutes, type Post } from '../../lib/posts';
+import { getVisiblePosts, formatDate, readingMinutes, relatedPosts, type Post } from '../../lib/posts';
+import { blogPosting, breadcrumbList, isoDate } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const posts = await getVisiblePosts();
@@ -13,8 +15,21 @@ const { post } = Astro.props as { post: Post };
 const { Content } = await render(post);
 const topic = getTopic(post.data.topic);
 const d = post.data;
+const related = relatedPosts(await getVisiblePosts(), post);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  ...(topic ? [{ name: topic.name, path: `/topics/${topic.slug}` }] : []),
+  { name: d.title, path: `/posts/${post.id}` },
+];
 ---
-<BaseLayout title={d.title} description={d.description}>
+<BaseLayout
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogType="article"
+  publishedTime={isoDate(d.pubDate)}
+  modifiedTime={d.updatedDate ? isoDate(d.updatedDate) : undefined}
+  jsonLd={[blogPosting(post), breadcrumbList(crumbs)]}
+>
   <article class="container post">
     {d.draft && (
       <p class="draft-banner" role="note">
@@ -45,6 +60,8 @@ const d = post.data;
       <p>Be a good neighbor: send this guide to a friend or family member who'd find it useful.</p>
       <p><a class="button" href={`mailto:?subject=${encodeURIComponent(d.title)}&body=${encodeURIComponent(`I thought you'd find this useful: ${new URL(`/posts/${post.id}`, SITE.url)}`)}`}>Email it to someone</a></p>
     </aside>
+
+    <RelatedGuides posts={related} />
 
     <footer class="post-footer measure">
       <a href={topic ? `/topics/${topic.slug}` : '/'}>← More {topic ? topic.name.toLowerCase() : ''} guides</a>

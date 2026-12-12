@@ -3,12 +3,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import { SITE, TOPICS } from '../data/site';
 import { getVisiblePosts } from '../lib/posts';
+import { organization, website } from '../lib/seo';
 
 const posts = await getVisiblePosts();
 const latest = posts.slice(0, 6);
 const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
 ---
-<BaseLayout>
+<BaseLayout jsonLd={[organization(), website()]}>
   <section class="hero">
     <div class="container">
       <h1>{SITE.name}</h1>

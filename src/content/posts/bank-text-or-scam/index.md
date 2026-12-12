@@ -1,5 +1,6 @@
 ---
 title: "Is this text from your bank, or from a scammer?"
+seoTitle: "Is this bank text real, or a scam?"
 description: "Fake delivery, bank and toll texts are the most common text scams, and they no longer have spelling mistakes to give them away. One habit protects you from all of them."
 pubDate: 2026-08-19
 topic: security
