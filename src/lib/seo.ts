@@ -1,4 +1,4 @@
-import { SITE } from '../data/site';
+import { SITE, getTopic } from '../data/site';
 import type { Post } from './posts';
 
 export type JsonLd = Record<string, unknown>;
@@ -71,10 +71,12 @@ export function breadcrumbList(items: { name: string; path: string }[]): JsonLd 
 export function blogPosting(post: Post): JsonLd {
   const url = absoluteUrl(`/posts/${post.id}`);
   const published = isoDate(post.data.pubDate);
+  const topic = getTopic(post.data.topic);
   return {
     '@type': 'BlogPosting',
     headline: post.data.title,
     description: post.data.description,
+    ...(topic ? { articleSection: topic.name } : {}),
     datePublished: published,
     dateModified: isoDate(post.data.updatedDate ?? post.data.pubDate),
     inLanguage: 'en',

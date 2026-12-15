@@ -14,7 +14,7 @@ Built with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.co
    - `seoTitle`: optional shorter title for Google and the browser tab, about 45 characters, so the full title stays under about 60. Leave it out when `title` is already short. The headline on the page stays `title`.
    - `description`: one or two sentences for cards and search results
    - `pubDate`: the publish date, e.g. `2026-12-08`
-   - `topic`: must match a topic in `src/data/site.ts` (currently `security`)
+   - `topic`: must match a topic in `src/data/site.ts`: `security`, `ai-for-teens`, or `ai-for-senior-citizens`
    - `oneThing`: the single action readers should remember
    - `draft: true` while you're working on it
 3. Put diagrams (SVG or PNG) in the same folder and add them with `![description of the picture](./diagram.svg)`. Always describe the picture; screen readers read it aloud.
@@ -23,7 +23,7 @@ Built with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.co
 
 ## Adding a topic
 
-Add an entry to `TOPICS` in `src/data/site.ts`. The topic gets its own page and menu link as soon as it has one published post.
+Add an entry to `TOPICS` in `src/data/site.ts`. The topic gets its own page and menu link as soon as it has one published post. To give that page a banner, add the image under `src/assets/banners/` and register it in `src/pages/topics/[topic].astro`.
 
 ## Running it on your computer
 

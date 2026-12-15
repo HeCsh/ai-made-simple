@@ -64,7 +64,7 @@ const crumbs = [
     <RelatedGuides posts={related} />
 
     <footer class="post-footer measure">
-      <a href={topic ? `/topics/${topic.slug}` : '/'}>← More {topic ? topic.name.toLowerCase() : ''} guides</a>
+      <a href={topic ? `/topics/${topic.slug}` : '/'}>← More {topic ? topic.name : ''} guides</a>
     </footer>
   </article>
 </BaseLayout>
