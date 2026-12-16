@@ -1,15 +1,22 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import { SITE, TOPICS } from '../data/site';
 import { getVisiblePosts } from '../lib/posts';
 import { organization, website } from '../lib/seo';
+import homeBanner from '../assets/banners/banner-home.jpg';
 
 const posts = await getVisiblePosts();
 const latest = posts.slice(0, 6);
 const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
+const homeBannerAlt =
+  'AI help, from neighbor to neighbor. Plain-English guides to using AI and staying safe from scams. A young man with a laptop and a woman talk with an older couple sitting on the porch steps.';
 ---
 <BaseLayout jsonLd={[organization(), website()]}>
+  <div class="banner">
+    <Image src={homeBanner} alt={homeBannerAlt} layout="full-width" format="webp" quality={75} />
+  </div>
   <section class="hero">
     <div class="container">
       <h1>{SITE.name}</h1>
@@ -61,6 +68,16 @@ const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.s
 </BaseLayout>
 
 <style>
+  .banner {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    line-height: 0;
+  }
+  .banner :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
   .hero {
     background: linear-gradient(180deg, var(--accent-soft), var(--bg));
     padding: 3.5rem 0 2.5rem;
