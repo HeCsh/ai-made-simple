@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/topics/using-ai",
+      "destination": "/topics/ai-for-senior-citizens",
+      "permanent": true
+    },
+    {
+      "source": "/topics/using-ai/",
+      "destination": "/topics/ai-for-senior-citizens",
+      "permanent": true
+    }
+  ]
+}
