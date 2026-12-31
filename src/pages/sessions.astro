@@ -1,0 +1,247 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { WEB3FORMS_ACCESS_KEY } from '../config';
+import { breadcrumbList } from '../lib/seo';
+
+const thanksUrl = new URL('/contact/thanks/', SITE.url).href;
+---
+<BaseLayout
+  title="Free AI sessions"
+  description="Free volunteer AI sessions for senior citizens and teens, online and in person around the San Francisco Bay Area."
+  jsonLd={breadcrumbList([
+    { name: 'Home', path: '/' },
+    { name: 'Sessions', path: '/sessions' },
+  ])}
+>
+  <div class="container page prose">
+    <h1>Free AI sessions</h1>
+
+    <p class="lede">
+      Hemansh runs free volunteer AI sessions for senior citizens and teens. Sessions can be
+      online, or in person around the San Francisco Bay Area. The goal is simple: help people
+      understand and use AI for everyday needs, in plain English, at a comfortable pace.
+    </p>
+
+    <h2>What a session covers</h2>
+    <p>
+      Each session is shaped around the people in the room. Common topics include:
+    </p>
+    <ul>
+      <li>Asking ChatGPT questions in everyday language</li>
+      <li>Using voice to talk with an AI tool</li>
+      <li>Getting help reading a confusing letter, bill, or form, after removing private details</li>
+      <li>Staying safe from AI scams and deepfakes</li>
+      <li>Using AI responsibly for school</li>
+    </ul>
+    <p>
+      You can ask questions as you go. There is no test at the end, and you do not need any
+      technical background.
+    </p>
+
+    <h2>Who it's for</h2>
+    <p>
+      Sessions are for senior citizens and teens, and for the families who help them. Hemansh
+      can also meet with senior centers, libraries, schools, and community groups.
+    </p>
+    <p>
+      If you are just getting started, or you already use AI a little and want to feel more
+      confident, you are welcome.
+    </p>
+
+    <h2>Online and in person</h2>
+    <p>
+      You can join online from home, or meet in person around the San Francisco Bay Area.
+      Tell us which format works for you, and a city if you would like to meet in person.
+      We will follow up to find a time that fits.
+    </p>
+
+    <h2>It's free</h2>
+    <p>
+      These are volunteer sessions. There is no fee to take part.
+    </p>
+
+    <h2 id="request">Request a volunteer session</h2>
+    <p>
+      Fill in this form and Hemansh will get back to you. Fields marked optional can be left
+      blank.
+    </p>
+
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
+      <input type="hidden" name="subject" value="AI Buddy volunteer session request" />
+      <input type="hidden" name="from_name" value="AI Buddy" />
+      <input type="hidden" name="redirect" value={thanksUrl} />
+
+      <div class="hp" aria-hidden="true">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div class="field">
+        <label for="name">Name <span class="req">(required)</span></label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email <span class="req">(required)</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone <span class="opt">(optional)</span></label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" />
+      </div>
+
+      <fieldset class="field choice">
+        <legend>Who is the session for? <span class="req">(required)</span></legend>
+        <label class="choice-option">
+          <input type="radio" name="audience" value="Senior citizens" required />
+          Senior citizens
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="audience" value="Teens" required />
+          Teens
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="audience" value="Both" required />
+          Both
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="audience" value="Other" required />
+          Other
+        </label>
+      </fieldset>
+
+      <fieldset class="field choice">
+        <legend>Format <span class="req">(required)</span></legend>
+        <label class="choice-option">
+          <input type="radio" name="format" value="Online" required />
+          Online
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="format" value="In person in the Bay Area" required />
+          In person in the Bay Area
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="format" value="Either" required />
+          Either
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="city">City <span class="opt">(optional)</span></label>
+        <input type="text" id="city" name="city" autocomplete="address-level2" />
+      </div>
+
+      <div class="field">
+        <label for="group-size">Group size <span class="opt">(optional)</span></label>
+        <input type="text" id="group-size" name="group_size" inputmode="numeric" />
+      </div>
+
+      <div class="field">
+        <label for="preferred-times">Preferred dates or times <span class="opt">(optional)</span></label>
+        <input type="text" id="preferred-times" name="preferred_times" />
+      </div>
+
+      <div class="field">
+        <label for="message">Message <span class="req">(required)</span></label>
+        <p class="hint" id="message-hint">
+          Tell us a little about the group, and anything you would like the session to cover.
+        </p>
+        <textarea id="message" name="message" rows="7" required aria-describedby="message-hint"></textarea>
+      </div>
+
+      <p class="form-actions">
+        <button class="button" type="submit">Send request</button>
+      </p>
+    </form>
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+  .lede { font-size: 1.2rem; color: var(--muted); }
+
+  .contact-form { margin-top: 1.75rem; }
+
+  .field { margin-bottom: 1.35rem; }
+  .field > label,
+  .choice legend {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+  .req, .opt { font-weight: 500; color: var(--muted); }
+
+  .field input[type='text'],
+  .field input[type='email'],
+  .field input[type='tel'],
+  .field textarea {
+    display: block;
+    width: 100%;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 0.7rem 0.85rem;
+  }
+  .field textarea { resize: vertical; min-height: 10rem; }
+  .field input:focus-visible,
+  .field textarea:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .choice {
+    border: 0;
+    padding: 0;
+    margin: 0 0 1.35rem;
+  }
+  .choice-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-weight: 500;
+    margin: 0.55rem 0 0;
+    cursor: pointer;
+  }
+  .choice-option input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.25rem;
+    flex: none;
+    accent-color: var(--accent);
+  }
+
+  .hint { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.5rem; }
+
+  .form-actions { margin: 1.75rem 0 0; }
+  .button {
+    font: inherit;
+    border: 0;
+    cursor: pointer;
+  }
+
+  /* Visually hidden honeypot for bots. People using the form never see it. */
+  .hp {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .hp input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    border: 0;
+  }
+</style>
