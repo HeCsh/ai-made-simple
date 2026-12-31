@@ -5,7 +5,7 @@ export type JsonLd = Record<string, unknown>;
 
 export const SHARE_IMAGE_PATH = '/og-default.png';
 export const LOGO_PATH = '/logo.png';
-export const SHARE_IMAGE_ALT = `${SITE.name}: friendly, plain-English help with AI`;
+export const SHARE_IMAGE_ALT = `${SITE.name}: ${SITE.tagline}`;
 
 export function absoluteUrl(path: string): string {
   const url = new URL(path, SITE.url);

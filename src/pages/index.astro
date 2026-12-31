@@ -11,7 +11,7 @@ const posts = await getVisiblePosts();
 const latest = posts.slice(0, 6);
 const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
 const homeBannerAlt =
-  'AI help, from neighbor to neighbor. Plain-English guides to using AI and staying safe from scams. A young man with a laptop and a woman talk with an older couple sitting on the porch steps.';
+  'Smart with AI. Safe from scams. Plain-English guides to using AI and staying safe from scams. A young man with a laptop and a woman talk with an older couple sitting on the porch steps.';
 ---
 <BaseLayout jsonLd={[organization(), website()]}>
   <div class="banner">
@@ -21,8 +21,9 @@ const homeBannerAlt =
     <div class="container">
       <h1>{SITE.name}</h1>
       <p class="tagline">{SITE.tagline}</p>
+      <p class="supporting">{SITE.supportingLine}</p>
       <p class="intro measure">
-        Think of us as the friendly neighbor you can ask about AI. Each short guide explains one thing,
+        Think of us as the friendly buddy you can ask about AI. Each short guide explains one thing,
         whether that is spotting a scam, using AI for school, or getting everyday help from tools like
         ChatGPT. It shows how it works in a simple picture and ends with the one thing to do. No jargon,
         written for every age.
@@ -41,9 +42,9 @@ const homeBannerAlt =
     )}
   </section>
 
-  <section class="container section" aria-labelledby="neighbors">
-    <div class="neighborly">
-      <h2 id="neighbors">Neighbors helping neighbors</h2>
+  <section class="container section" aria-labelledby="buddies">
+    <div class="buddy-note">
+      <h2 id="buddies">Buddies helping each other</h2>
       <p>
         The best way to learn about AI is from someone you trust. Read a guide, then pass it on to a
         parent, a grandparent, a friend or the neighbor next door. That's how a whole community gets
@@ -87,6 +88,11 @@ const homeBannerAlt =
     font-size: 1.3rem;
     color: var(--accent-strong);
     font-weight: 500;
+    margin-bottom: 0.35rem;
+  }
+  .supporting {
+    font-size: 1.1rem;
+    color: var(--muted);
     margin-bottom: 1.25rem;
   }
   .intro { color: var(--muted); margin: 0; }
@@ -97,7 +103,7 @@ const homeBannerAlt =
     grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
     gap: 1.25rem;
   }
-  .neighborly {
+  .buddy-note {
     background: var(--surface);
     border: 1px solid var(--border);
     border-left: 6px solid var(--accent);
