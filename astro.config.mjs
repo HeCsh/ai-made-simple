@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import { SITE_URL } from './src/config.ts';
 
 export default defineConfig({
-  // Canonical origin. Keep on aineighbors.org until aibuddyedu.org is live.
+  // Canonical origin for the live site.
   site: SITE_URL,
   trailingSlash: 'ignore',
   // The old "Using AI well" topic was split. Most of those guides now live
