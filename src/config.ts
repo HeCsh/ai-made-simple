@@ -1,6 +1,5 @@
-// Canonical origin for the live site. Keep this on aineighbors.org until
-// aibuddyedu.org is purchased and live; then switch to https://www.aibuddyedu.org.
-export const SITE_URL = 'https://www.aineighbors.org';
+// Canonical origin for the live site.
+export const SITE_URL = 'https://www.aibuddyedu.org';
 
 // Web3Forms access key for the contact form.
 // This key is meant to be public (it is sent in the form HTML).

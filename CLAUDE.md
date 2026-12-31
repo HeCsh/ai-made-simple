@@ -1,6 +1,6 @@
 # Notes for Claude
 
-This is "AI Buddy" (currently aineighbors.org; planned domain aibuddyedu.org), a volunteer AI-education site owned by Hemansh (16), with his father Mohit reviewing. Theme: a friendly buddy helping people of every age understand AI. Topics: Security, AI for teens, and AI for senior citizens. Audience: teenagers, non-technical adults and older people. The site was called "Security in the AI era" until 2026-12-06, then "AI Neighbors" until the AI Buddy rebrand.
+This is "AI Buddy" (aibuddyedu.org), a volunteer AI-education site owned by Hemansh (16), with his father Mohit reviewing. Theme: a friendly buddy helping people of every age understand AI. Topics: Security, AI for teens, and AI for senior citizens. Audience: teenagers, non-technical adults and older people. The site was called "Security in the AI era" until 2026-12-06, then "AI Neighbors" until the AI Buddy rebrand.
 
 ## Ground rules
 - Hemansh owns the post text and the About page. Write or rewrite prose only when Mohit or Hemansh explicitly asks (Mohit asked for the first post and About page on 2026-12-01). The About page discloses that AI tools help with research, writing and building; keep that line accurate.
