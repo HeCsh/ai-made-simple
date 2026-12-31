@@ -1,9 +1,13 @@
+import { SITE_URL } from '../config';
+
 export const SITE = {
-  name: 'AI Neighbors',
-  tagline: 'Friendly, plain-English help with AI, from neighbor to neighbor.',
-  // Home page browser title. Shorter than the tagline so Google does not cut it off.
-  homeTitle: 'AI Neighbors — Plain-English help with AI',
-  url: 'https://www.aineighbors.org',
+  name: 'AI Buddy',
+  // Main tagline and supporting line live here so they are easy to swap.
+  tagline: 'Smart with AI. Safe from scams.',
+  supportingLine: 'Your friendly guide to AI, for every age.',
+  // Home page browser title. Kept under 60 characters so Google does not cut it off.
+  homeTitle: 'AI Buddy — Smart with AI. Safe from scams.',
+  url: SITE_URL,
   author: 'Hemansh',
 };
 
