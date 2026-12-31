@@ -84,6 +84,7 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
               <li><a href={`/topics/${t.slug}`} aria-current={isCurrent(`/topics/${t.slug}`) ? 'page' : undefined}>{t.name}</a></li>
             ))}
             <li><a href="/about" aria-current={isCurrent('/about') ? 'page' : undefined}>About</a></li>
+            <li><a href="/contact" aria-current={isCurrent('/contact') ? 'page' : undefined}>Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -96,6 +97,7 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
     <footer class="site-footer">
       <div class="container footer-inner">
         <p class="footer-brand">{SITE.name}</p>
+        <p><a href="/contact">Contact</a></p>
         <p>{SITE.tagline} A volunteer project started by {SITE.author}.</p>
         <p>
           Think you've been scammed? Report it to the FTC at{' '}

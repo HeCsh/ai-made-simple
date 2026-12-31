@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { WEB3FORMS_ACCESS_KEY } from '../config';
+import { breadcrumbList } from '../lib/seo';
+
+const thanksUrl = new URL('/contact/thanks/', SITE.url).href;
+---
+<BaseLayout
+  title="Contact"
+  description="Send a question or feedback, or ask for a free AI workshop for a library, school, or senior center."
+  jsonLd={breadcrumbList([
+    { name: 'Home', path: '/' },
+    { name: 'Contact', path: '/contact' },
+  ])}
+>
+  <div class="container page prose">
+    <h1>Contact us</h1>
+
+    <p class="lede">
+      Have a question or some feedback? Want a free workshop or session for a library, school, or
+      senior center? Write to us here. We read every message.
+    </p>
+
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
+      <input type="hidden" name="subject" value="New message from AI Neighbors contact form" />
+      <input type="hidden" name="from_name" value="AI Neighbors" />
+      <input type="hidden" name="redirect" value={thanksUrl} />
+
+      <div class="hp" aria-hidden="true">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div class="field">
+        <label for="name">Name <span class="req">(required)</span></label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email <span class="req">(required)</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+
+      <div class="field">
+        <label for="organization">Organization <span class="opt">(optional)</span></label>
+        <input type="text" id="organization" name="organization" autocomplete="organization" />
+      </div>
+
+      <fieldset class="field choice">
+        <legend>What's this about? <span class="req">(required)</span></legend>
+        <label class="choice-option">
+          <input type="radio" name="inquiry" value="General question or feedback" required />
+          General question or feedback
+        </label>
+        <label class="choice-option">
+          <input type="radio" name="inquiry" value="Request a workshop" required />
+          Request a workshop
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="message">Message <span class="req">(required)</span></label>
+        <p class="hint workshop-hint" id="workshop-hint">
+          Tell us your organization, rough audience size, and preferred dates.
+        </p>
+        <textarea id="message" name="message" rows="7" required></textarea>
+      </div>
+
+      <p class="form-actions">
+        <button class="button" type="submit">Send message</button>
+      </p>
+    </form>
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+  .lede { font-size: 1.2rem; color: var(--muted); }
+
+  .contact-form { margin-top: 1.75rem; }
+
+  .field { margin-bottom: 1.35rem; }
+  .field > label,
+  .choice legend {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+  .req, .opt { font-weight: 500; color: var(--muted); }
+
+  .field input[type='text'],
+  .field input[type='email'],
+  .field textarea {
+    display: block;
+    width: 100%;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 0.7rem 0.85rem;
+  }
+  .field textarea { resize: vertical; min-height: 10rem; }
+  .field input:focus-visible,
+  .field textarea:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .choice {
+    border: 0;
+    padding: 0;
+    margin: 0 0 1.35rem;
+  }
+  .choice-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-weight: 500;
+    margin: 0.55rem 0 0;
+    cursor: pointer;
+  }
+  .choice-option input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.25rem;
+    flex: none;
+    accent-color: var(--accent);
+  }
+
+  .hint { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.5rem; }
+  /* Show the workshop hint only after that choice is selected. */
+  .workshop-hint { display: none; }
+  .contact-form:has(input[name='inquiry'][value='Request a workshop']:checked) .workshop-hint {
+    display: block;
+  }
+  /* If :has() is unavailable, keep the hint visible so workshop requests still get the prompt. */
+  @supports not selector(:has(*)) {
+    .workshop-hint { display: block; }
+  }
+
+  .form-actions { margin: 1.75rem 0 0; }
+  .button {
+    font: inherit;
+    border: 0;
+    cursor: pointer;
+  }
+
+  /* Visually hidden honeypot for bots. People using the form never see it. */
+  .hp {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .hp input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    border: 0;
+  }
+</style>
