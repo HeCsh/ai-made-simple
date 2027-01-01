@@ -76,6 +76,14 @@ const { kicker, title, lede, tone = 'teal', size = 'page' } = Astro.props;
   .tone-ink .lede { color: #eef7f6; }
   .tone-warm .lede { color: var(--muted); }
   .hero-copy :global(p) { max-width: 38rem; }
+  .hero-copy :global(.hero-lede) {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.55;
+  }
+  .tone-teal .hero-copy :global(.hero-lede),
+  .tone-ink .hero-copy :global(.hero-lede) { color: #eef7f6; }
+  .tone-warm .hero-copy :global(.hero-lede) { color: var(--muted); }
   .hero-copy :global(a) { color: inherit; }
   .tone-teal :global(a),
   .tone-ink :global(a) {
