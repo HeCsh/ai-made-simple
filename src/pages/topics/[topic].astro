@@ -1,19 +1,10 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import PageHero from '../../components/PageHero.astro';
 import { TOPICS } from '../../data/site';
 import { getVisiblePosts } from '../../lib/posts';
 import { breadcrumbList } from '../../lib/seo';
-import securityBanner from '../../assets/banners/banner-security.jpg';
-import teensBanner from '../../assets/banners/banner-teens.jpg';
-import seniorsBanner from '../../assets/banners/banner-seniors.jpg';
-
-const BANNERS = {
-  security: securityBanner,
-  'ai-for-teens': teensBanner,
-  'ai-for-senior-citizens': seniorsBanner,
-};
 
 export async function getStaticPaths() {
   const posts = await getVisiblePosts();
@@ -24,7 +15,6 @@ export async function getStaticPaths() {
 }
 
 const { topic, posts } = Astro.props;
-const banner = BANNERS[topic.slug];
 ---
 <BaseLayout
   title={topic.name}
@@ -34,15 +24,13 @@ const banner = BANNERS[topic.slug];
     { name: topic.name, path: `/topics/${topic.slug}` },
   ])}
 >
-  {banner && (
-    <div class="banner">
-      <Image src={banner} alt={topic.bannerAlt} layout="full-width" format="webp" quality={75} />
-    </div>
-  )}
+  <PageHero
+    tone={topic.headerTone}
+    kicker="Topic"
+    title={topic.name}
+    lede={topic.description}
+  />
   <div class="container page">
-    <p class="eyebrow">Topic</p>
-    <h1>{topic.name}</h1>
-    <p class="lede measure">{topic.description}</p>
     <div class="grid">
       {posts.map((post) => <PostCard post={post} showTopic={false} />)}
     </div>
@@ -50,17 +38,6 @@ const banner = BANNERS[topic.slug];
 </BaseLayout>
 
 <style>
-  .banner {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    line-height: 0;
-  }
-  .banner :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
   .page { padding-top: 2.5rem; }
-  .lede { font-size: 1.15rem; color: var(--muted); margin-bottom: 2rem; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.25rem; }
 </style>

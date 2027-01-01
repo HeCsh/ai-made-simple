@@ -1,11 +1,13 @@
 ---
 title: "How to tell if a photo is AI-generated"
-description: "A photo can look completely real and still be made by AI. Here's what to look for, how to check who posted it, and why a good fake can still fool anyone."
+description: "A photo can look completely real and still be made by AI. What to look for, how to check who posted it, and why a good fake can still fool anyone."
 pubDate: 2026-12-12
 topic: security
 oneThing: "If a photo is pushing you to hurry or send money, don't trust the picture until you've checked it another way."
 draft: false
 ---
+
+A photo can look totally real and still be made by AI. Zooming in helps sometimes. It doesn't always. If the picture is pushing you to hurry or send money, check it another way before you trust it.
 
 ## A real case
 

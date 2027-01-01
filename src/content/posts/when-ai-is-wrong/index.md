@@ -1,11 +1,12 @@
 ---
 title: "When AI sounds sure but is wrong"
-description: "Chatbots can make up facts and say them with total confidence. Here's a real case that cost two lawyers, and a simple way to check before you trust an answer."
+description: "Chatbots can make up facts and say them with total confidence. A real case that cost two lawyers, and a simple way to check before you trust an answer."
 pubDate: 2026-10-21
 topic: ai-for-senior-citizens
-oneThing: "For anything important, ask the chatbot where the information came from, then check that source yourself."
 draft: false
 ---
+
+A chatbot can sound completely sure and still be making it up. That's not a rare glitch. It's how these tools write. For anything important, ask where the information came from, then check that source yourself.
 
 ## A real case
 
@@ -18,8 +19,6 @@ The airline on the other side couldn't find the cases and told the court. The ju
 A chatbot doesn't look things up the way a library or a search engine does. It writes the answer that *sounds* most likely, one word at a time, based on patterns in what it learned. Most of the time that answer is right. But when it doesn't know, it doesn't always say so. It can fill the gap with something that looks just like a real fact: a name, a date, a statistic, a quote, a book title.
 
 People call this **"hallucinating."** The tricky part is that a made-up answer reads exactly like a correct one, with the same confident tone.
-
-![Why a chatbot can be confidently wrong: it writes what sounds likely, not what it has checked. A made-up answer looks the same as a real one. The fix: ask for the source, then check the source yourself.](./how-it-works.svg)
 
 ## When it matters most
 

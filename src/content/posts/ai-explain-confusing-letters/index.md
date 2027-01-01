@@ -4,11 +4,12 @@ seoTitle: "Using AI to explain a bill or letter"
 description: "Medical bills, insurance letters and official notices can be hard to read. AI can explain them in plain words, as long as you remove your private details first."
 pubDate: 2026-11-18
 topic: ai-for-senior-citizens
-oneThing: "Before you paste anything in, remove names, account numbers and ID numbers, then ask it to explain the letter in simple words."
 draft: false
 ---
 
-## The problem
+You open a hospital bill and it's a wall of codes. Or an insurance letter that says "this is not a bill." You don't have to guess what it means. A chatbot can explain it in plain words, as long as you take your private details out first.
+
+## Why these letters are so hard
 
 Some of the most important mail we get is also the hardest to read: a hospital bill full of codes, an insurance letter that says "this is not a bill," a notice about benefits with three different deadlines. Many people put these aside, or guess what they mean.
 
@@ -25,8 +26,6 @@ Whatever you type into a chatbot leaves your computer. By default, OpenAI can us
 You can replace them with words like *"[my name]"* or *"[account number]."* The explanation will be just as good.
 
 For extra privacy, ChatGPT has a **Temporary Chat** option. Temporary chats don't appear in your history, aren't used to train its models, and are deleted from OpenAI's systems after 30 days ([OpenAI](https://help.openai.com/en/articles/7730893-data-controls-faq)).
-
-![Three steps to understanding a confusing letter with AI: first remove your name, account numbers and ID numbers; then paste in the text and ask for a simple explanation; then ask what you need to do and by when, and check anything important with the sender.](./how-it-works.svg)
 
 ## Step 2: Ask for a plain explanation
 

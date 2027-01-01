@@ -1,35 +1,32 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
+import PageHero from '../components/PageHero.astro';
+import AuthorPhoto from '../components/AuthorPhoto.astro';
 import { SITE, TOPICS } from '../data/site';
 import { getVisiblePosts } from '../lib/posts';
 import { organization, website } from '../lib/seo';
-import homeBanner from '../assets/banners/banner-home.jpg';
 
 const posts = await getVisiblePosts();
 const latest = posts.slice(0, 6);
 const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
-const homeBannerAlt =
-  'Smart with AI. Safe from scams. Plain-English guides to using AI and staying safe from scams. A young man with a laptop and a woman talk with an older couple sitting on the porch steps.';
 ---
 <BaseLayout jsonLd={[organization(), website()]}>
-  <div class="banner">
-    <Image src={homeBanner} alt={homeBannerAlt} layout="full-width" format="webp" quality={75} />
-  </div>
-  <section class="hero">
-    <div class="container">
-      <h1>{SITE.name}</h1>
-      <p class="tagline">{SITE.tagline}</p>
-      <p class="supporting">{SITE.supportingLine}</p>
-      <p class="intro measure">
-        Think of us as the friendly buddy you can ask about AI. Each short guide explains one thing,
-        whether that is spotting a scam, using AI for school, or getting everyday help from tools like
-        ChatGPT. It shows how it works in a simple picture and ends with the one thing to do. No jargon,
-        written for every age.
-      </p>
-    </div>
-  </section>
+  <PageHero
+    size="home"
+    tone="teal"
+    title={SITE.name}
+    lede="I'm Hemansh, a high school student in the Bay Area. I write short guides about AI for people who want the plain version."
+  >
+    <p class="hero-intro">
+      Some guides are about scams. Some are about using ChatGPT for school, or for everyday stuff
+      like a confusing letter. I keep them short, and I link the sources.
+    </p>
+    <p class="hero-actions">
+      <a class="button" href="/sessions">Ask about a session</a>
+    </p>
+    <AuthorPhoto slot="aside" />
+  </PageHero>
 
   <section class="container section" aria-labelledby="latest">
     <h2 id="latest">Latest guides</h2>
@@ -42,19 +39,13 @@ const homeBannerAlt =
     )}
   </section>
 
-  <section class="container section" aria-labelledby="buddies">
-    <div class="buddy-note">
-      <h2 id="buddies">Buddies helping each other</h2>
-      <p>
-        The best way to learn about AI is from someone you trust. Read a guide, then pass it on to a
-        parent, a grandparent, a friend or the neighbor next door. That's how a whole community gets
-        safer and smarter together.
-      </p>
-      <p>
-        Hemansh also runs free volunteer AI sessions for senior citizens and teens, online and in
-        person around the San Francisco Bay Area. <a href="/sessions">Ask about a session</a>.
-      </p>
-    </div>
+  <section class="container section" aria-labelledby="sessions">
+    <h2 id="sessions">Free sessions</h2>
+    <p class="measure">
+      I also run free volunteer AI sessions for senior citizens and teens. They can be online,
+      or in person around the San Francisco Bay Area. If you want one, you can
+      {' '}<a href="/sessions">ask about a session</a>.
+    </p>
   </section>
 
   {activeTopics.length > 0 && (
@@ -73,47 +64,19 @@ const homeBannerAlt =
 </BaseLayout>
 
 <style>
-  .banner {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    line-height: 0;
-  }
-  .banner :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-  .hero {
-    background: linear-gradient(180deg, var(--accent-soft), var(--bg));
-    padding: 3.5rem 0 2.5rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .tagline {
-    font-size: 1.3rem;
-    color: var(--accent-strong);
-    font-weight: 500;
-    margin-bottom: 0.35rem;
-  }
-  .supporting {
+  .hero-intro {
+    margin: 1rem 0 1.25rem;
     font-size: 1.1rem;
-    color: var(--muted);
-    margin-bottom: 1.25rem;
+    line-height: 1.55;
+    color: #eef7f6;
   }
-  .intro { color: var(--muted); margin: 0; }
+  .hero-actions { margin: 0; }
   .section { margin-top: 2.5rem; }
   .section h2 { margin-top: 0; }
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
     gap: 1.25rem;
-  }
-  .buddy-note {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 6px solid var(--accent);
-    border-radius: 0 var(--radius) var(--radius) 0;
-    padding: 1.4rem 1.6rem 0.4rem;
-    max-width: var(--measure);
   }
   .topics { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
   .topics li {

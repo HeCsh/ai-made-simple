@@ -1,12 +1,14 @@
 ---
 title: "That panicked call from your grandchild might not be them"
 seoTitle: "Grandchild scam calls that sound real"
-description: "Scammers can now copy a person's voice from a short video clip. Here's how the fake emergency call works, and the simple habit that stops it."
+description: "Scammers can copy a person's voice from a short video clip. This is how the fake emergency call works, and the habit that stops it."
 pubDate: 2026-07-15
 topic: security
 oneThing: "If a panicked call from family asks for money, hang up and call them back on the number you already have."
 draft: false
 ---
+
+You get a call that sounds exactly like your kid or grandkid. They're crying. They need money right now.
 
 ## A real case
 

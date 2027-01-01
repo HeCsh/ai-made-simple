@@ -1,11 +1,12 @@
 ---
 title: "Talking to ChatGPT with your voice"
-description: "If typing is slow or tiring, you can talk to ChatGPT and hear it answer. Here's how to start, and what not to say out loud."
+description: "If typing is slow or tiring, you can talk to ChatGPT and hear it answer. How to start, and what not to say out loud."
 pubDate: 2026-10-07
 topic: ai-for-senior-citizens
-oneThing: "Select the voice button, talk the way you would to a person, and don't say passwords or account numbers."
 draft: false
 ---
+
+If typing is slow or tiring, you can talk to ChatGPT and hear it answer. Select the voice button, talk the way you would to a person, and don't say passwords or account numbers.
 
 ## If typing gets in the way
 
@@ -27,8 +28,6 @@ On a computer, go to **chatgpt.com**, select **Start Voice** in the message box,
 When you are done, select the exit control. The microphone control mutes you if you need a quiet moment. You can also interrupt: start talking, and it should follow the newest thing you said ([OpenAI](https://help.openai.com/en/articles/20001274-chatgpt-voice)).
 
 There is a different control, **Dictate**, that only turns your speech into text for you to edit and send. Voice is the one that talks back.
-
-![How a voice chat works: select the Voice icon, talk in plain words, listen while the answer also appears as text, and don't say passwords or account numbers.](./how-it-works.svg)
 
 ## Three things to try
 

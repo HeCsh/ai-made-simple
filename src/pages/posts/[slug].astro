@@ -46,10 +46,12 @@ const crumbs = [
       </p>
     </header>
 
-    <aside class="one-thing measure" aria-label="The one thing to do">
-      <p class="one-thing-label">The one thing to do</p>
-      <p class="one-thing-text">{d.oneThing}</p>
-    </aside>
+    {d.oneThing && (
+      <aside class="one-thing measure" aria-label="The one thing to do">
+        <p class="one-thing-label">The one thing to do</p>
+        <p class="one-thing-text">{d.oneThing}</p>
+      </aside>
+    )}
 
     <div class="prose">
       <Content />
@@ -57,7 +59,7 @@ const crumbs = [
 
     <aside class="share measure" aria-label="Share this guide">
       <p class="share-title">Know someone who should read this?</p>
-      <p>Be a good buddy: send this guide to a friend or family member who'd find it useful.</p>
+      <p>If this helped, send it to someone who might need it.</p>
       <p><a class="button" href={`mailto:?subject=${encodeURIComponent(d.title)}&body=${encodeURIComponent(`I thought you'd find this useful: ${new URL(`/posts/${post.id}`, SITE.url)}`)}`}>Email it to someone</a></p>
     </aside>
 

@@ -1,12 +1,14 @@
 ---
 title: "Is ChatGPT safe? What not to share and the settings to check"
 seoTitle: "Is ChatGPT safe? Privacy guide"
-description: "ChatGPT is a real tool from OpenAI. It is not a private notebook. Here's what not to share, which privacy settings to check, and how to delete your history."
+description: "ChatGPT is a real tool from OpenAI. It is not a private notebook. What not to share, which privacy settings to check, and how to delete your history."
 pubDate: 2026-12-26
 topic: security
 oneThing: "Leave passwords, ID numbers and bank details out of ChatGPT, and turn off Improve the model for everyone if you don't want new chats used for training."
 draft: false
 ---
+
+Is ChatGPT a scam? No. It's a real tool from OpenAI. Is it private like a locked notebook? Also no. Leave passwords, ID numbers and bank details out of it.
 
 ## The short answer
 
@@ -40,8 +42,6 @@ ChatGPT is useful when the question does not need your private details.
 - Full names and addresses of kids or other family members. The FTC says a Social Security number, street address, phone number, and family financial information should stay private ([FTC](https://consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0001-netcetera_0.pdf)).
 
 If a letter or form is hard to read, replace the private parts with words like *"[my name]"* or *"[account number]."* The explanation can still be useful. Then check anything important with the office that sent it. ChatGPT can sound sure and still be wrong, which we explain in [When AI sounds sure but is wrong](/posts/when-ai-is-wrong).
-
-![How to use ChatGPT more privately: leave passwords, ID numbers, and bank details out; turn off Improve the model for everyone in Data controls; review Memory and delete chats you no longer need; use chatgpt.com or the official OpenAI app.](./how-it-works.svg)
 
 ## The settings to check right now
 

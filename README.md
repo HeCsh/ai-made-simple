@@ -16,15 +16,17 @@ Built with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.co
    - `description`: one or two sentences for cards and search results
    - `pubDate`: the publish date, e.g. `2026-12-08`
    - `topic`: must match a topic in `src/data/site.ts`: `security`, `ai-for-teens`, or `ai-for-senior-citizens`
-   - `oneThing`: the single action readers should remember
+   - `oneThing`: optional. The single action readers should remember, shown in a box at the top when it helps
    - `draft: true` while you're working on it
-3. Put diagrams (SVG or PNG) in the same folder and add them with `![description of the picture](./diagram.svg)`. Always describe the picture; screen readers read it aloud.
+3. Put diagrams (SVG or PNG) in the same folder only when a picture helps, and add them with `![description of the picture](./diagram.svg)`. Always describe the picture; screen readers read it aloud. Do not use AI-generated images.
 4. Open a pull request. Vercel posts a preview link, where drafts are visible.
 5. When the post is approved, change `draft: true` to `draft: false` and merge. It goes live in about a minute.
 
 ## Adding a topic
 
-Add an entry to `TOPICS` in `src/data/site.ts`. The topic gets its own page and menu link as soon as it has one published post. To give that page a banner, add the image under `src/assets/banners/` and register it in `src/pages/topics/[topic].astro`.
+Add an entry to `TOPICS` in `src/data/site.ts`. The topic gets its own page and menu link as soon as it has one published post. Topic pages use a type-and-color header, not a picture banner.
+
+To add a photo of Hemansh later, put the file in `public/` and set `photo` in `src/data/site.ts` to that path, such as `'/hemansh.jpg'`. Leave `photo` unset to show no photo and no placeholder.
 
 ## Running it on your computer
 

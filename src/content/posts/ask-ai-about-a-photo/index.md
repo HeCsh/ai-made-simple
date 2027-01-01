@@ -1,11 +1,12 @@
 ---
 title: "Take a picture and ask AI what it is"
-description: "A plant, an error message, or a symbol you don't recognize is easier to show than to describe. Here's how to ask ChatGPT about a photo, and when not to trust the answer."
+description: "A plant, an error message, or a symbol you don't recognize is easier to show than to describe. How to ask ChatGPT about a photo, and when not to trust the answer."
 pubDate: 2026-11-04
 topic: ai-for-senior-citizens
-oneThing: "Take a clear photo, ask a plain question, and don't use the answer for a medical or money decision."
 draft: false
 ---
+
+Some things are easier to show than to describe. A plant in the yard. A weird error on the TV. You can take a picture and ask ChatGPT what it sees. Don't use that answer for a medical or money decision.
 
 ## When a picture is easier
 
@@ -20,8 +21,6 @@ Some things are hard to put into words. A plant in the yard. A message on the TV
 If the answer misses, say so. *"That's the wrong part of the photo. Look at the red button."* You can add another picture in the same chat ([OpenAI](https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq)).
 
 If typing the question is hard, you can talk instead. Voice works in the same chat, and you can add a picture while you are talking ([OpenAI](https://help.openai.com/en/articles/20001274-chatgpt-voice)). The steps are in [Talking to ChatGPT with your voice](/posts/talk-to-chatgpt-with-voice).
-
-![How to ask about a photo: take a clear picture, add it with the plus button, ask a plain question, then check anything important another way.](./how-it-works.svg)
 
 ## Useful things to ask
 

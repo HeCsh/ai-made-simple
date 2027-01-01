@@ -1,15 +1,16 @@
 ---
 title: "Homework and AI: helping vs. cheating"
-description: "Most teens now use chatbots for schoolwork. Here's where the line is between AI that helps you learn and AI that does the work for you, for students and their parents."
+description: "Most teens now use chatbots for schoolwork. Where the line is between AI that helps you learn and AI that does the work for you, for students and their parents."
 pubDate: 2026-12-02
 topic: ai-for-teens
-oneThing: "Use AI to explain things to you, not to produce the work you hand in, and check your school's rules first."
 draft: false
 ---
 
+Using ChatGPT for homework is normal now. The useful question is simpler than people make it: after you use it, do you understand more, or did it just do the work?
+
 ## What's actually happening
 
-Using AI for school is now normal. In a survey of U.S. teens taken in fall 2025, 54% said they had used chatbots to help with schoolwork, and one in ten said they do all or most of their schoolwork with a chatbot's help ([Pew Research Center](https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/)).
+In a survey of U.S. teens taken in fall 2025, 54% said they had used chatbots to help with schoolwork, and one in ten said they do all or most of their schoolwork with a chatbot's help ([Pew Research Center](https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/)).
 
 Teens also think a lot of it crosses the line. Nearly 60% said students at their school use chatbots to cheat "very often" or "somewhat often" ([The Star, reporting Pew's findings](https://www.thestar.com.my/tech/tech-news/2026/02/25/more-than-half-of-teens-use-chatbots-for-schoolwork-survey-finds)).
 
