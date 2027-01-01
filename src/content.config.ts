@@ -16,8 +16,8 @@ const posts = defineCollection({
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     topic: z.enum(TOPIC_SLUGS),
-    // The single most important action, shown in a box at the top of the post.
-    oneThing: z.string(),
+    // Optional single action, shown in a box at the top of the post when it helps.
+    oneThing: z.string().optional(),
     author: z.string().default('Hemansh'),
     // Drafts show up in previews but never on the live site.
     draft: z.boolean().default(false),

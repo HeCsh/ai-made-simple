@@ -1,0 +1,25 @@
+---
+import { SITE } from '../data/site';
+---
+{SITE.photo && (
+  <img
+    class="author-photo"
+    src={SITE.photo}
+    alt={SITE.photoAlt}
+    width="240"
+    height="240"
+  />
+)}
+
+<style>
+  .author-photo {
+    display: block;
+    width: min(12rem, 42vw);
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+</style>

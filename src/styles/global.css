@@ -97,6 +97,16 @@ img, svg, video { max-width: 100%; height: auto; }
 /* Post body */
 .prose { max-width: var(--measure); }
 .prose img { border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+@media (max-width: 40rem) {
+  .prose p:has(> img) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .prose img {
+    min-width: 36rem;
+    max-width: none;
+  }
+}
 .prose blockquote {
   margin: 1.5rem 0;
   padding: 0.25rem 0 0.25rem 1.25rem;

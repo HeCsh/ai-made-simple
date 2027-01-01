@@ -1,12 +1,13 @@
 ---
 title: "Are AI detectors accurate? What students and parents should know"
 seoTitle: "Are AI detectors accurate?"
-description: "AI detectors guess. They can flag an essay you wrote yourself, and they can miss one a chatbot wrote. Here's what students and parents should know."
+description: "AI detectors guess. They can flag an essay you wrote yourself, and they can miss one a chatbot wrote. What students and parents should know."
 pubDate: 2026-12-19
 topic: ai-for-teens
-oneThing: "Write your essay in Google Docs or Word, which keep a history of your drafts, and save your outline and notes so you can show your work if a detector flags you by mistake."
 draft: false
 ---
+
+Can a website tell if ChatGPT wrote your essay? No. It can guess. And it can guess wrong. Write in Google Docs or Word so you still have a history of your drafts if a detector flags you by mistake.
 
 ## The short answer
 
@@ -27,8 +28,6 @@ The idea is that a chatbot picks likely words, so the writing looks smooth and s
 Clear, formal, carefully structured writing is often predictable. OpenAI said "text that is very predictable cannot be reliably identified," and that its classifier sometimes labeled human writing as AI-written, and did it confidently ([OpenAI](https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/)). Ars Technica found detectors flagging passages from the U.S. Constitution, because that language shows up so often in the text these models learned from ([Ars Technica](https://arstechnica.com/information-technology/2023/07/why-ai-detectors-think-the-us-constitution-was-written-by-ai/)). A careful school essay can look the same way to the software: even sentences, familiar phrases, and a steady structure. You do not fix that by adding typos. Write clearly, and keep the record of how you wrote it.
 
 A detector also does not check whether the writing is true. A chatbot can sound polished and still invent facts. We explain that in [When AI sounds sure but is wrong](/posts/when-ai-is-wrong).
-
-![How an AI detector reads an essay: you write it yourself, the tool scores how predictable the words look instead of finding a hidden mark, and it can both flag real writing and miss chatbot writing. Your drafts and notes are the record. A score is a guess.](./how-it-works.svg)
 
 ## What the evidence shows
 

@@ -8,7 +8,9 @@ oneThing: "Never tap a link in a surprise text. Open the company's app or type i
 draft: false
 ---
 
-## A real problem
+You get a text that says your package could not be delivered. Or that your bank saw unusual activity. Don't tap the link. Open the company's app, or type the website yourself.
+
+## Why these texts are so common
 
 Americans reported losing $470 million to scams that started with a text message in 2024. That's more than five times the amount reported in 2020, and since most scams are never reported, the real number is likely much higher ([FTC](https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024)).
 

@@ -1,0 +1,95 @@
+---
+interface Props {
+  kicker?: string;
+  title: string;
+  lede?: string;
+  tone?: 'teal' | 'ink' | 'warm';
+  size?: 'home' | 'page';
+}
+const { kicker, title, lede, tone = 'teal', size = 'page' } = Astro.props;
+---
+<header class:list={['page-hero', `tone-${tone}`, `size-${size}`]}>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      {kicker && <p class="kicker">{kicker}</p>}
+      <h1>{title}</h1>
+      {lede && <p class="lede">{lede}</p>}
+      <slot />
+    </div>
+    <div class="hero-aside">
+      <slot name="aside" />
+    </div>
+  </div>
+</header>
+
+<style>
+  .page-hero {
+    border-bottom: 1px solid var(--border);
+    padding: 2.75rem 0 2.5rem;
+  }
+  .size-home { padding: 3.25rem 0 3rem; }
+  .tone-teal {
+    background: linear-gradient(135deg, #0b6a6a 0%, #0a5858 58%, #084848 100%);
+    color: #fff;
+  }
+  .tone-ink {
+    background: linear-gradient(135deg, #1c2a2e 0%, #163338 55%, #0b4a4a 100%);
+    color: #fff;
+  }
+  .tone-warm {
+    background: linear-gradient(135deg, #f3efe4 0%, #e7f1ef 100%);
+    color: var(--text);
+    border-bottom-color: var(--border);
+  }
+  .hero-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem 2.5rem;
+  }
+  .hero-copy { flex: 1 1 20rem; max-width: 42rem; }
+  .hero-aside:empty { display: none; }
+  .kicker {
+    margin: 0 0 0.55rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .tone-teal .kicker,
+  .tone-ink .kicker { color: #d7efee; }
+  .tone-warm .kicker { color: var(--accent-strong); }
+  h1 {
+    margin: 0 0 0.85rem;
+    color: inherit;
+  }
+  .size-home h1 {
+    font-size: clamp(2.4rem, 1.6rem + 3.2vw, 3.6rem);
+  }
+  .lede {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.55;
+    max-width: 38rem;
+  }
+  .tone-teal .lede,
+  .tone-ink .lede { color: #eef7f6; }
+  .tone-warm .lede { color: var(--muted); }
+  .hero-copy :global(p) { max-width: 38rem; }
+  .hero-copy :global(a) { color: inherit; }
+  .tone-teal :global(a),
+  .tone-ink :global(a) {
+    color: #fff;
+    text-decoration-thickness: 0.1em;
+  }
+  .tone-teal :global(.button),
+  .tone-ink :global(.button) {
+    background: #fff;
+    color: var(--accent-strong);
+  }
+  .tone-teal :global(.button:hover),
+  .tone-ink :global(.button:hover) {
+    background: #e6f2f1;
+    color: var(--accent-strong);
+  }
+</style>

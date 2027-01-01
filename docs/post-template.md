@@ -1,34 +1,36 @@
 ---
-title: "Sample post: how every guide is laid out"
+title: "Sample post: how a guide can be laid out"
 # seoTitle: "Optional shorter title for Google, about 45 characters. The heading on the page stays title."
-description: "A placeholder that shows the shape of a guide. Copy this folder to start a new post, then replace everything."
+description: "A placeholder that shows one possible shape of a guide. Copy this folder to start a new post, then replace everything."
 pubDate: 2026-12-01
 topic: security
-oneThing: "This box holds the single action you want readers to remember, in one plain sentence."
+# oneThing: "Optional. Use this box only when one action is the thing readers should remember."
 draft: true
 ---
 
-This is the template for a new guide. Copy it into a new folder in `src/content/posts/` as `index.md`, then replace the text. Keep `draft: true` until the post is approved.
+This is a starting template, not a required layout. Copy it into a new folder in `src/content/posts/` as `index.md`, then replace the text. Keep `draft: true` until the post is approved.
 
-Every guide follows the same four parts, so readers always know where they are.
+Open in a direct, conversational way: a question, a short generic scenario such as "You get a text that says...", or a straight answer. Do not start every guide the same way.
 
-## 1. A real case
+Use a "one thing to do" box only when it helps. Add `oneThing` in the settings above if you want that box. Skip it when the post already ends with a clear action.
 
-*Start with something that actually happened, in two or three sentences. Say who it happened to (no names needed), what they saw or heard, and what it cost them. Link to the source, such as a news report or an official warning from the FBI or FTC.*
+A "how it works" diagram is also optional. Use one only when a picture makes the steps easier to follow. If you add a diagram, save it as an SVG in this post's folder and describe it in the alt text.
 
-## 2. How the trick works
+Do not use AI-generated images, stock illustration, or the same four-part outline on every post.
 
-*Explain the trick step by step, as if to a grandparent. Then show it as a diagram. Save the diagram as an SVG file in this post's folder and add it like this:*
+## A real case
+
+*If the guide is about a scam or a documented incident, start with something that actually happened. Say who it happened to (no names needed), what they saw or heard, and what it cost them. Link to the source, such as a news report or an official warning from the FBI or FTC. Skip this section when the guide is a how-to.*
+
+## How it works
+
+*Explain the idea step by step, as if to a grandparent. Add a diagram only if it helps.*
 
 ![Example diagram: a scammer sends an urgent message, the reader pauses, then checks with the real person or company directly.](./diagram.svg)
 
-## 3. What AI changed
+## What to do
 
-*Name the old advice that no longer works, and why. For example, what used to give a scam away, and why AI has removed that clue.*
-
-## 4. What to do
-
-*List no more than three habits. Each one should be something a reader can do today without buying anything or installing anything.*
+*List a few habits a reader can do today without buying anything or installing anything.*
 
 - First habit
 - Second habit
