@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
 import { SITE } from '../data/site';
 import { WEB3FORMS_ACCESS_KEY } from '../config';
 import { breadcrumbList } from '../lib/seo';
@@ -14,15 +15,12 @@ const thanksUrl = new URL('/contact/thanks/', SITE.url).href;
     { name: 'Sessions', path: '/sessions' },
   ])}
 >
+  <PageHero
+    tone="teal"
+    title="Free AI sessions"
+    lede="Hemansh runs free volunteer AI sessions for senior citizens and teens. Sessions can be online, or in person around the San Francisco Bay Area. The goal is simple: help people understand and use AI for everyday needs, in plain English, at a comfortable pace."
+  />
   <div class="container page prose">
-    <h1>Free AI sessions</h1>
-
-    <p class="lede">
-      Hemansh runs free volunteer AI sessions for senior citizens and teens. Sessions can be
-      online, or in person around the San Francisco Bay Area. The goal is simple: help people
-      understand and use AI for everyday needs, in plain English, at a comfortable pace.
-    </p>
-
     <h2>What a session covers</h2>
     <p>
       Each session is shaped around the people in the room. Common topics include:
@@ -160,12 +158,12 @@ const thanksUrl = new URL('/contact/thanks/', SITE.url).href;
 
 <style>
   .page { padding-top: 2.5rem; }
-  .lede { font-size: 1.2rem; color: var(--muted); }
+  .page h2:first-child { margin-top: 0; }
 
   .contact-form { margin-top: 1.75rem; }
 
   .field { margin-bottom: 1.35rem; }
-  .field > label,
+  .field > label:not(.choice-option),
   .choice legend {
     display: block;
     font-weight: 600;
@@ -199,16 +197,17 @@ const thanksUrl = new URL('/contact/thanks/', SITE.url).href;
   }
   .choice-option {
     display: flex;
-    align-items: flex-start;
-    gap: 0.65rem;
+    align-items: center;
+    gap: 0.9rem;
     font-weight: 500;
-    margin: 0.55rem 0 0;
+    margin: 0.7rem 0 0;
+    min-height: 2.75rem;
     cursor: pointer;
   }
   .choice-option input {
-    width: 1.25rem;
-    height: 1.25rem;
-    margin-top: 0.25rem;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0;
     flex: none;
     accent-color: var(--accent);
   }
