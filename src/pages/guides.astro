@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import PageHero from '../components/PageHero.astro';
+import { getVisiblePosts } from '../lib/posts';
+import { breadcrumbList } from '../lib/seo';
+
+const posts = await getVisiblePosts();
+---
+<BaseLayout
+  title="All guides"
+  description="Every AI Buddy guide, newest first. Short reads about scams, school, and everyday AI."
+  jsonLd={breadcrumbList([
+    { name: 'Home', path: '/' },
+    { name: 'All guides', path: '/guides' },
+  ])}
+>
+  <PageHero
+    tone="teal"
+    title="All guides"
+    lede="Every guide, newest first. Pick one that looks useful."
+  />
+  <div class="container page">
+    {posts.length === 0 ? (
+      <p class="meta">The first guide is on its way.</p>
+    ) : (
+      <div class="grid">
+        {posts.map((post) => <PostCard post={post} />)}
+      </div>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .page { padding-top: 2.5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.25rem; }
+</style>

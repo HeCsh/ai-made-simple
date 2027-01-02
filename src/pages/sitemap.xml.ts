@@ -19,6 +19,7 @@ export const GET: APIRoute = async () => {
 
   const urls: { loc: string; lastmod?: string }[] = [
     { loc: absoluteUrl('/'), lastmod: newest ? isoDate(newest) : undefined },
+    { loc: absoluteUrl('/guides'), lastmod: newest ? isoDate(newest) : undefined },
     { loc: absoluteUrl('/about') },
     { loc: absoluteUrl('/sessions') },
     { loc: absoluteUrl('/contact') },
