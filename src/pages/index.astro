@@ -7,9 +7,10 @@ import { SITE, TOPICS } from '../data/site';
 import { getVisiblePosts } from '../lib/posts';
 import { organization, website } from '../lib/seo';
 
+const PAGE_SIZE = 6;
 const posts = await getVisiblePosts();
-const latest = posts.slice(0, 6);
 const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.slug));
+const hasMore = posts.length > PAGE_SIZE;
 ---
 <BaseLayout jsonLd={[organization(), website()]}>
   <PageHero
@@ -29,13 +30,37 @@ const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.s
   </PageHero>
 
   <section class="container section" aria-labelledby="latest">
-    <h2 id="latest">Latest guides</h2>
-    {latest.length === 0 ? (
+    <div class="latest-head">
+      <h2 id="latest">Latest guides</h2>
+      {posts.length > 0 && (
+        <a class="see-all" href="/guides">See all guides</a>
+      )}
+    </div>
+    {posts.length === 0 ? (
       <p class="meta">The first guide is on its way.</p>
     ) : (
-      <div class="grid">
-        {latest.map((post) => <PostCard post={post} />)}
-      </div>
+      <>
+        <div class="grid" id="latest-guides" data-page-size={PAGE_SIZE}>
+          {posts.map((post, index) => (
+            <div
+              class:list={['guide-item', { 'is-collapsed': index >= PAGE_SIZE }]}
+            >
+              <PostCard post={post} />
+            </div>
+          ))}
+        </div>
+        {hasMore && (
+          <p class="show-more-wrap">
+            <button
+              class="button show-more-guides"
+              type="button"
+              aria-controls="latest-guides"
+            >
+              Show more guides
+            </button>
+          </p>
+        )}
+      </>
     )}
   </section>
 
@@ -73,10 +98,43 @@ const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.s
   .hero-actions { margin: 0; }
   .section { margin-top: 2.5rem; }
   .section h2 { margin-top: 0; }
+  .latest-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  .latest-head h2 { margin-bottom: 0; }
+  .see-all {
+    font-weight: 600;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
     gap: 1.25rem;
+  }
+  .guide-item { min-width: 0; }
+  /* Hide extras only when JavaScript is on. Without JS, every guide stays visible. */
+  :global(html.js) .guide-item.is-collapsed { display: none; }
+  .show-more-wrap {
+    display: none;
+    margin: 1.5rem 0 0;
+  }
+  :global(html.js) .show-more-wrap { display: block; }
+  :global(html.js) .show-more-wrap[hidden] { display: none; }
+  .show-more-guides {
+    font: inherit;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: 0;
+    cursor: pointer;
+    min-height: 48px;
+    padding: 0.85rem 1.5rem;
   }
   .topics { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
   .topics li {
@@ -91,3 +149,31 @@ const activeTopics = TOPICS.filter((t) => posts.some((p) => p.data.topic === t.s
   .topics a { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
   .topics span { color: var(--muted); }
 </style>
+
+<script>
+  const list = document.getElementById('latest-guides');
+  const button = document.querySelector('.show-more-guides');
+  const wrap = document.querySelector('.show-more-wrap');
+
+  if (list && button instanceof HTMLButtonElement && wrap) {
+    const pageSize = Number(list.dataset.pageSize) || 6;
+    const items = [...list.querySelectorAll('.guide-item')];
+    let shown = Math.min(pageSize, items.length);
+
+    const hideButtonIfDone = () => {
+      if (shown >= items.length) wrap.setAttribute('hidden', '');
+    };
+
+    hideButtonIfDone();
+
+    button.addEventListener('click', () => {
+      const next = items.slice(shown, shown + pageSize);
+      next.forEach((item) => item.classList.remove('is-collapsed'));
+      shown += next.length;
+      hideButtonIfDone();
+
+      const firstLink = next[0]?.querySelector('a');
+      if (firstLink instanceof HTMLElement) firstLink.focus();
+    });
+  }
+</script>
